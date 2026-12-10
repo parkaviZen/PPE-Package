@@ -30,11 +30,66 @@ namespace Vedanta.PPE.EditorTools
             return UnityEditor.PackageManager.PackageInfo.FindForAssembly(typeof(PPEPackageInstaller).Assembly);
         }
 
+        // GitHub does not accept files over 100 MB, so very large files are stored in LargeFiles~ as
+        // <name>.part1, <name>.part2 ... (+ <name>.meta.bak). They are joined back into the package here.
+        static readonly string[][] LargeFiles =
+        {
+            new[] { "PPE_Only_Room.fbx", "Art/Models/18102026" },
+        };
+
+        [MenuItem("Tools/PPE Package/Join Large Files")]
+        static void MenuJoin() { JoinLargeFiles(true); }
+
+        static void JoinLargeFiles(bool verbose)
+        {
+            var info = Info();
+            if (info == null) return;
+            string dir = Path.Combine(info.resolvedPath, "LargeFiles~");
+            if (!Directory.Exists(dir)) return;
+            bool changed = false;
+            foreach (var lf in LargeFiles)
+            {
+                string name = lf[0];
+                string dest = Path.Combine(info.resolvedPath, lf[1], name);
+                if (File.Exists(dest) && new FileInfo(dest).Length > 1024 * 1024) continue;   // already joined
+                try
+                {
+                    string tmp = dest + ".joining";
+                    int n = 0;
+                    using (var output = new FileStream(tmp, FileMode.Create, FileAccess.Write))
+                    {
+                        for (int i = 1; ; i++)
+                        {
+                            string part = Path.Combine(dir, name + ".part" + i);
+                            if (!File.Exists(part)) break;
+                            using (var input = File.OpenRead(part)) input.CopyTo(output);
+                            n++;
+                        }
+                    }
+                    if (n == 0) { File.Delete(tmp); continue; }
+                    if (File.Exists(dest)) File.Delete(dest);
+                    File.Move(tmp, dest);
+                    string metaBak = Path.Combine(dir, name + ".meta.bak");
+                    string metaDest = dest + ".meta";
+                    if (File.Exists(metaBak) && !File.Exists(metaDest)) File.Copy(metaBak, metaDest);
+                    changed = true;
+                    Debug.Log("[PPE] Joined " + n + " parts into " + lf[1] + "/" + name);
+                }
+                catch (Exception e)
+                {
+                    Debug.LogError("[PPE] Could not join " + name + ": " + e.Message + " (the package folder must be writable: copy it into the project's Packages folder).");
+                }
+            }
+            if (changed) AssetDatabase.Refresh();
+            else if (verbose) Debug.Log("[PPE] Large files are already joined.");
+        }
+
         static void AutoInstall()
         {
             if (EditorApplication.isPlayingOrWillChangePlaymode || BuildPipeline.isBuildingPlayer) return;
             var info = Info();
             if (info == null) return;
+            JoinLargeFiles(false);
             try
             {
                 if (File.Exists(MarkerFile) && File.ReadAllText(MarkerFile) == info.version) return;
