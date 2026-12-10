@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "userId": "DEMO01",
+      "userName": "Demo User",
+      "pinHash": "c0ea62d1ff129cc7622b5020a8704fccec0a2cfb68cf0ea496c962fde12d4fce",
+      "agency": "Demo Agency",
+      "department": "Training"
+    }
+  ]
+}
