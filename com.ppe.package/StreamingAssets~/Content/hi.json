@@ -1,0 +1,2872 @@
+{
+  "language": "hi",
+  "texts": [
+    {
+      "key": "t_9b6e46a0",
+      "source": "STEP 01 / 10",
+      "text": ""
+    },
+    {
+      "key": "t_f1f8e749",
+      "source": "VEDANTA ALUMINIUM",
+      "text": "वेदांता एल्युमिनियम"
+    },
+    {
+      "key": "t_dd05f63d",
+      "source": "PPE TRAINING & POT REDRESSING",
+      "text": "पीपीई प्रशिक्षण और पॉट रीड्रेसिंग"
+    },
+    {
+      "key": "t_d279823d",
+      "source": "Follow the control guide below to learn how to navigate and interact with the environment.",
+      "text": "वातावरण में घूमना और उससे इंटरैक्ट करना सीखने के लिए नीचे दी गई कंट्रोल गाइड का पालन करें।"
+    },
+    {
+      "key": "t_15117096",
+      "source": "↺ Instructions",
+      "text": "↺ निर्देश"
+    },
+    {
+      "key": "t_7b68b4f3",
+      "source": "Select your preferred language below to proceed through the training module.",
+      "text": "प्रशिक्षण मॉड्यूल आगे बढ़ाने के लिए नीचे अपनी पसंदीदा भाषा चुनें।"
+    },
+    {
+      "key": "t_013060fc",
+      "source": "VEDANTA ALUMINIUM — POTLINE OPERATIONS",
+      "text": "वेदांता एल्युमिनियम — पॉटलाइन संचालन"
+    },
+    {
+      "key": "t_0c2b81a9",
+      "source": "VIRTUAL REALITY & 3D CONTROLS",
+      "text": "वर्चुअल रियलिटी और 3D कंट्रोल"
+    },
+    {
+      "key": "t_a2cb55b3",
+      "source": "Hindi",
+      "text": ""
+    },
+    {
+      "key": "t_a19dd7ca",
+      "source": "<color=#58B947><b>[√]</b></color> Item <color=#58B947><b>[WEARED]</b></color>",
+      "text": ""
+    },
+    {
+      "key": "t_d53d0dd1",
+      "source": "↺ Reset PPE",
+      "text": "↺ पीपीई रीसेट करें"
+    },
+    {
+      "key": "t_b28b70ef",
+      "source": "Potline Safety Induction",
+      "text": "पॉटलाइन सुरक्षा परिचय"
+    },
+    {
+      "key": "t_d01d062e",
+      "source": "Review the mandatory PPE protocol and training objectives below.",
+      "text": "नीचे अनिवार्य पीपीई प्रोटोकॉल और प्रशिक्षण के उद्देश्यों की समीक्षा करें।"
+    },
+    {
+      "key": "t_1b9ae0bb",
+      "source": "English",
+      "text": ""
+    },
+    {
+      "key": "t_087484f0",
+      "source": "Locate and click on the industrial safety helmet on the cabinet shelf.",
+      "text": "अलमारी की शेल्फ पर रखा औद्योगिक सुरक्षा हेलमेट ढूँढें और उस पर क्लिक करें।"
+    },
+    {
+      "key": "t_ec32de3d",
+      "source": "Step 1: Equip Safety Helmet",
+      "text": "चरण 1: सुरक्षा हेलमेट पहनें"
+    },
+    {
+      "key": "t_1b187e35",
+      "source": "START TRAINING  ➔",
+      "text": "प्रशिक्षण शुरू करें  ➔"
+    },
+    {
+      "key": "t_7e75b517",
+      "source": "MOVE TO WORKPLACE  ➔",
+      "text": "कार्यस्थल पर जाएँ  ➔"
+    },
+    {
+      "key": "t_ad813466",
+      "source": "<b><color=#66CCFF>Look Around</color></b>\nHold the Right Mouse Button and drag the mouse to rotate the view.\n\n<b><color=#66CCFF>Move Around</color></b>\nUse W, A, S, D or the Arrow Keys to move through the environment.\nPress E to rotate right and Q to rotate left.\n\n<b><color=#58B947>Interact</color></b>\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "<b><color=#66CCFF>चारों ओर देखें</color></b>\nदृश्य घुमाने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें।\n\n<b><color=#66CCFF>घूमें</color></b>\nवातावरण में चलने के लिए W, A, S, D या ऐरो कीज़ का उपयोग करें।\nदाएँ घूमने के लिए E और बाएँ घूमने के लिए Q दबाएँ।\n\n<b><color=#58B947>इंटरैक्ट करें</color></b>\nहाइलाइट की गई वस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "t_e42615d6",
+      "source": "Personal Protective Equipment (PPE) is essential for protecting workers from heat, sparks, molten metal, dust, and other hazards during potline operations.\n\n<b><color=#66CCFF>Before starting the task:</color></b>\n• Wear the required safety helmet.\n• Use safety goggles or a face shield to protect the eyes and face.\n• Wear heat-resistant gloves.\n• Use protective clothing / molten-metal protection suit.\n• Wear safety shoes and required leg protection.\n• Use a respirator when instructed for dust or fumes.\n\n<b><color=#FFAA44>Important:</color></b> Always inspect PPE before use and replace any damaged or unsuitable equipment.\n\n<b><color=#58B947>Objective:</color></b> Select and wear all required PPE correctly before entering the work area or starting the pot redressing activity.",
+      "text": "व्यक्तिगत सुरक्षा उपकरण (पीपीई) पॉटलाइन संचालन के दौरान श्रमिकों को गर्मी, चिंगारियों, पिघली धातु, धूल और अन्य खतरों से बचाने के लिए आवश्यक हैं।\n\n<b><color=#66CCFF>कार्य शुरू करने से पहले:</color></b>\n• आवश्यक सुरक्षा हेलमेट पहनें।\n• आँखों और चेहरे की सुरक्षा के लिए सेफ्टी गॉगल्स या फेस शील्ड का उपयोग करें।\n• गर्मी-रोधी दस्ताने पहनें।\n• सुरक्षात्मक कपड़े / पिघली धातु से बचाव वाला सूट पहनें।\n• सुरक्षा जूते और आवश्यक पैर सुरक्षा पहनें।\n• निर्देश मिलने पर धूल या धुएँ के लिए रेस्पिरेटर का उपयोग करें।\n\n<b><color=#FFAA44>महत्वपूर्ण:</color></b> उपयोग से पहले हमेशा पीपीई की जाँच करें और क्षतिग्रस्त या अनुपयुक्त उपकरण बदल दें।\n\n<b><color=#58B947>उद्देश्य:</color></b> कार्य क्षेत्र में प्रवेश करने या पॉट रीड्रेसिंग गतिविधि शुरू करने से पहले सभी आवश्यक पीपीई सही ढंग से चुनें और पहनें।"
+    },
+    {
+      "key": "t_47dcc8ac",
+      "source": "Odia",
+      "text": ""
+    },
+    {
+      "key": "t_2cd1dc84",
+      "source": "PPE Safety Training Protocol",
+      "text": "पीपीई सुरक्षा प्रशिक्षण प्रोटोकॉल"
+    },
+    {
+      "key": "t_f8801972",
+      "source": "Follow the step-by-step procedures to equip all mandatory Personal Protective Equipment before entering the facility plant floor.\n\nClick on each equipment item in the room to equip it onto your worker avatar.",
+      "text": "प्लांट फ्लोर में प्रवेश करने से पहले सभी अनिवार्य व्यक्तिगत सुरक्षा उपकरण पहनने के लिए चरण-दर-चरण प्रक्रिया का पालन करें।\n\nअपने वर्कर अवतार को पहनाने के लिए कमरे में हर उपकरण पर क्लिक करें।"
+    },
+    {
+      "key": "t_4dcb8a12",
+      "source": "All mandatory Personal Protective Equipment items have been properly equipped and verified. Now you are to move to the workplace.",
+      "text": "सभी अनिवार्य व्यक्तिगत सुरक्षा उपकरण सही ढंग से पहन लिए गए हैं और सत्यापित हो गए हैं। अब आप कार्यस्थल पर जाएँ।"
+    },
+    {
+      "key": "t_0bf4754c",
+      "source": "Inspect the cabinet shelves and select the standard safety helmet.",
+      "text": "अलमारी की शेल्फ़ों को देखें और मानक सुरक्षा हेलमेट चुनें।"
+    },
+    {
+      "key": "t_8f5e74d5",
+      "source": "Step 2: Equip Safety Shoes",
+      "text": "चरण 2: सुरक्षा जूते पहनें"
+    },
+    {
+      "key": "t_13431c4b",
+      "source": "Select the heat-resistant industrial safety shoes on the lower rack.",
+      "text": "निचले रैक पर रखे गर्मी-रोधी औद्योगिक सुरक्षा जूते चुनें।"
+    },
+    {
+      "key": "t_38b4f936",
+      "source": "Step 3: Equip Face Shield",
+      "text": "चरण 3: फेस शील्ड पहनें"
+    },
+    {
+      "key": "t_eb51bbae",
+      "source": "Select the face shield to protect against radiant heat.",
+      "text": "विकिरण ऊष्मा से बचाव के लिए फेस शील्ड चुनें।"
+    },
+    {
+      "key": "t_f1aebd13",
+      "source": "Step 4: Equip Dust Mask",
+      "text": "चरण 4: डस्ट मास्क पहनें"
+    },
+    {
+      "key": "t_8f36cf2b",
+      "source": "Select the particulate dust mask respirator.",
+      "text": "कणीय धूल से बचाने वाला डस्ट मास्क रेस्पिरेटर चुनें।"
+    },
+    {
+      "key": "t_21f23184",
+      "source": "Step 5: Equip Gloves",
+      "text": "चरण 5: दस्ताने पहनें"
+    },
+    {
+      "key": "t_0af38ac5",
+      "source": "Select the heavy-duty thermal heat-resistant gloves.",
+      "text": "भारी-भरकम थर्मल गर्मी-रोधी दस्ताने चुनें।"
+    },
+    {
+      "key": "t_72cbfe75",
+      "source": "Step 6: Equip Safety Goggles",
+      "text": "चरण 6: सेफ्टी गॉगल्स पहनें"
+    },
+    {
+      "key": "t_0eb79a25",
+      "source": "Select the safety goggles for close eye protection.",
+      "text": "आँखों की नज़दीकी सुरक्षा के लिए सेफ्टी गॉगल्स चुनें।"
+    },
+    {
+      "key": "t_781f1ff9",
+      "source": "Step 7: Equip Balaclava",
+      "text": "चरण 7: बालाक्लावा पहनें"
+    },
+    {
+      "key": "t_e040a51c",
+      "source": "Select the flame-retardant balaclava hood.",
+      "text": "आग-रोधी बालाक्लावा हुड चुनें।"
+    },
+    {
+      "key": "t_4418c74b",
+      "source": "Step 8: Equip Alu Safe Coat",
+      "text": "चरण 8: एलू सेफ कोट पहनें"
+    },
+    {
+      "key": "t_a147f5cc",
+      "source": "Select the aluminized thermal protection Alu Safe coat.",
+      "text": "एल्युमिनाइज़्ड थर्मल सुरक्षा वाला एलू सेफ कोट चुनें।"
+    },
+    {
+      "key": "t_7a928adb",
+      "source": "Step 9: Equip Leg Guard",
+      "text": "चरण 9: लेग गार्ड पहनें"
+    },
+    {
+      "key": "t_af11913f",
+      "source": "Select the thermal leg guard protection.",
+      "text": "थर्मल लेग गार्ड सुरक्षा चुनें।"
+    },
+    {
+      "key": "t_3255bfc3",
+      "source": "✓ PPE COMPLIANCE CERTIFIED",
+      "text": "✓ पीपीई अनुपालन प्रमाणित"
+    },
+    {
+      "key": "t_5fbd55e8",
+      "source": "NEXT",
+      "text": "आगे"
+    },
+    {
+      "key": "t_78a9bcb9",
+      "source": "Controller Guide",
+      "text": "कंट्रोलर गाइड"
+    },
+    {
+      "key": "t_cf970b8b",
+      "source": "Review the standard operational guidelines and gather all required tools before approaching the reduction cells.",
+      "text": "मानक संचालन दिशानिर्देशों की समीक्षा करें और रिडक्शन सेल के पास जाने से पहले सभी आवश्यक औज़ार इकट्ठा करें।"
+    },
+    {
+      "key": "t_2b8b619d",
+      "source": "Aluminium Shovel",
+      "text": "एल्युमिनियम बेलचा"
+    },
+    {
+      "key": "t_c98fefd7",
+      "source": "Step 5: Open the First Hood",
+      "text": "चरण 5: पहला हुड खोलें"
+    },
+    {
+      "key": "t_5f36476c",
+      "source": "Approach the pot. Click on the highlighted hood to open it.",
+      "text": "पॉट के पास जाएँ। हाइलाइट किए गए हुड पर क्लिक करके उसे खोलें।"
+    },
+    {
+      "key": "t_455b5346",
+      "source": "Step 6: Open the Second Hood",
+      "text": "चरण 6: दूसरा हुड खोलें"
+    },
+    {
+      "key": "t_21fdc0de",
+      "source": "Click on the next highlighted hood to open it and get full access to the pot.",
+      "text": "अगले हाइलाइट किए गए हुड पर क्लिक करके उसे खोलें और पॉट तक पूरी पहुँच पाएँ।"
+    },
+    {
+      "key": "t_cc33bb3f",
+      "source": "Start Training",
+      "text": "प्रशिक्षण शुरू करें"
+    },
+    {
+      "key": "t_f0a21551",
+      "source": "Step 1: Select Aluminium Scraper",
+      "text": "चरण 1: एल्युमिनियम स्क्रेपर चुनें"
+    },
+    {
+      "key": "t_72199d64",
+      "source": "Inspect the tools rack and select the Aluminium Scraper used for web plate cleaning.",
+      "text": "औज़ार रैक को देखें और वेब प्लेट की सफाई में उपयोग होने वाला एल्युमिनियम स्क्रेपर चुनें।"
+    },
+    {
+      "key": "t_34c19199",
+      "source": "Step 2: Select Crust Breaking Hammer",
+      "text": "चरण 2: क्रस्ट ब्रेकिंग हैमर चुनें"
+    },
+    {
+      "key": "t_589cef72",
+      "source": "Select the Crust Breaking Hammer used to break the hard crust.",
+      "text": "कठोर क्रस्ट तोड़ने के लिए उपयोग होने वाला क्रस्ट ब्रेकिंग हैमर चुनें।"
+    },
+    {
+      "key": "t_dd800990",
+      "source": "Step 3: Select Aluminium Shovel",
+      "text": "चरण 3: एल्युमिनियम बेलचा चुनें"
+    },
+    {
+      "key": "t_594a8d9b",
+      "source": "Select the Aluminium Shovel used to remove the excess material.",
+      "text": "अतिरिक्त सामग्री हटाने के लिए उपयोग होने वाला एल्युमिनियम बेलचा चुनें।"
+    },
+    {
+      "key": "t_592efec4",
+      "source": "Step 4: Select Aluminium Tray",
+      "text": "चरण 4: एल्युमिनियम ट्रे चुनें"
+    },
+    {
+      "key": "t_8b9be154",
+      "source": "Select the Aluminium Tray used to collect the excess material.",
+      "text": "अतिरिक्त सामग्री इकट्ठा करने के लिए उपयोग होने वाली एल्युमिनियम ट्रे चुनें।"
+    },
+    {
+      "key": "t_e5219419",
+      "source": "Step 1: Workplace Introduction & Preparation",
+      "text": "चरण 1: कार्यस्थल परिचय और तैयारी"
+    },
+    {
+      "key": "t_00f52af5",
+      "source": "Pot Redressing Standard Operations",
+      "text": "पॉट रीड्रेसिंग मानक संचालन"
+    },
+    {
+      "key": "t_1196bc97",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_b70d76a4",
+      "source": "Aluminium Scraper",
+      "text": "एल्युमिनियम स्क्रेपर"
+    },
+    {
+      "key": "t_4912b45c",
+      "source": "Q1. Question text",
+      "text": ""
+    },
+    {
+      "key": "t_d53db04b",
+      "source": "<color=#58B947><b>[COLLECTED]</b></color>",
+      "text": "<color=#58B947><b>[एकत्र किया]</b></color>"
+    },
+    {
+      "key": "t_a01ffe63",
+      "source": "COLLECTED TOOLS",
+      "text": "एकत्र किए गए औज़ार"
+    },
+    {
+      "key": "t_e9f12d0c",
+      "source": "↺ Reset Step",
+      "text": "↺ चरण रीसेट करें"
+    },
+    {
+      "key": "t_3275f01a",
+      "source": "STEP 01 / 27",
+      "text": ""
+    },
+    {
+      "key": "t_ba34f958",
+      "source": "Step 8: Hard Crust Breaking",
+      "text": "चरण 8: कठोर क्रस्ट तोड़ना"
+    },
+    {
+      "key": "t_17a24eb7",
+      "source": "Click the Crust Breaking Hammer in the tools panel to break the hard crust and remove the big crust boulders.",
+      "text": "कठोर क्रस्ट तोड़ने और बड़े क्रस्ट के टुकड़े हटाने के लिए टूल पैनल में क्रस्ट ब्रेकिंग हैमर पर क्लिक करें।"
+    },
+    {
+      "key": "t_d47af32c",
+      "source": "Step 9: Place Aluminium Tray",
+      "text": "चरण 9: एल्युमिनियम ट्रे रखें"
+    },
+    {
+      "key": "t_d73f387b",
+      "source": "Click the Aluminium Tray in the tools panel to place it beside the pot.",
+      "text": "ट्रे को पॉट के बगल में रखने के लिए टूल पैनल में एल्युमिनियम ट्रे पर क्लिक करें।"
+    },
+    {
+      "key": "t_ce18b276",
+      "source": "Step 10: Remove Excess Material",
+      "text": "चरण 10: अतिरिक्त सामग्री हटाएँ"
+    },
+    {
+      "key": "t_42a9ff15",
+      "source": "Click the Aluminium Shovel in the tools panel. Dump all the excess material in the aluminium tray and do not throw excess material in the -3m area.",
+      "text": "टूल पैनल में एल्युमिनियम बेलचे पर क्लिक करें। सारी अतिरिक्त सामग्री एल्युमिनियम ट्रे में डालें और अतिरिक्त सामग्री को -3 मीटर वाले क्षेत्र में न फेंकें।"
+    },
+    {
+      "key": "t_6d75dca0",
+      "source": "Select the correct answer.",
+      "text": "सही उत्तर चुनें।"
+    },
+    {
+      "key": "t_00dcfad1",
+      "source": "Crust Breaking Hammer",
+      "text": "क्रस्ट ब्रेकिंग हैमर"
+    },
+    {
+      "key": "t_7baebac1",
+      "source": "Step 7: Web Plate Cleaning",
+      "text": "चरण 7: वेब प्लेट की सफाई"
+    },
+    {
+      "key": "t_5abf6000",
+      "source": "Click the Aluminium Scraper in the tools panel to clean the web plate. Ensure that web plate material falls in the pot.",
+      "text": "वेब प्लेट साफ़ करने के लिए टूल पैनल में एल्युमिनियम स्क्रेपर पर क्लिक करें। सुनिश्चित करें कि वेब प्लेट की सामग्री पॉट में गिरे।"
+    },
+    {
+      "key": "t_3605524e",
+      "source": "Before completion, the operator must verify every item below. Click an item to confirm it.",
+      "text": "पूरा करने से पहले ऑपरेटर को नीचे दिए हर बिंदु की पुष्टि करनी होगी। पुष्टि करने के लिए किसी बिंदु पर क्लिक करें।"
+    },
+    {
+      "key": "t_a57af1e4",
+      "source": "Step 11: Level the Covering Material",
+      "text": "चरण 11: ढकने वाली सामग्री को समतल करें"
+    },
+    {
+      "key": "t_7ef41799",
+      "source": "Click the Aluminium Scraper in the tools panel again to spread the covering material evenly across the anode.",
+      "text": "ढकने वाली सामग्री को एनोड पर समान रूप से फैलाने के लिए टूल पैनल में फिर से एल्युमिनियम स्क्रेपर पर क्लिक करें।"
+    },
+    {
+      "key": "t_51a2f0b9",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  No loose tools",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  कोई औज़ार खुला नहीं छूटा"
+    },
+    {
+      "key": "t_9db7eeb4",
+      "source": "✓ POT REDRESSING COMPLETED",
+      "text": "✓ पॉट रीड्रेसिंग पूर्ण"
+    },
+    {
+      "key": "t_659b00dc",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  No side flame",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  कोई साइड फ्लेम नहीं"
+    },
+    {
+      "key": "t_aaa210d7",
+      "source": "Question 1 / 4",
+      "text": ""
+    },
+    {
+      "key": "t_e0caec11",
+      "source": "Step 12: Close the First Hood",
+      "text": "चरण 12: पहला हुड बंद करें"
+    },
+    {
+      "key": "t_36a255fc",
+      "source": "Click on the highlighted hood to close it.",
+      "text": "हाइलाइट किए गए हुड पर क्लिक करके उसे बंद करें।"
+    },
+    {
+      "key": "t_03d6ea0c",
+      "source": "Step 13: Close the Second Hood",
+      "text": "चरण 13: दूसरा हुड बंद करें"
+    },
+    {
+      "key": "t_f776f79c",
+      "source": "Click on the remaining open hood to close the pot.",
+      "text": "पॉट बंद करने के लिए शेष खुले हुड पर क्लिक करें।"
+    },
+    {
+      "key": "t_effe6cb0",
+      "source": "NEXT QUESTION  ➔",
+      "text": "अगला प्रश्न  ➔"
+    },
+    {
+      "key": "t_698c20e1",
+      "source": "Pot Redressing Completed",
+      "text": "पॉट रीड्रेसिंग पूर्ण"
+    },
+    {
+      "key": "t_ee969eb5",
+      "source": "Congratulations! The pot redressing activity has been completed successfully. The web plate is cleaned, the hard crust is broken, the excess material is removed, the covering material is levelled and both hoods are closed.",
+      "text": "बधाई हो! पॉट रीड्रेसिंग गतिविधि सफलतापूर्वक पूरी हो गई है। वेब प्लेट साफ़ हो गई है, कठोर क्रस्ट टूट गया है, अतिरिक्त सामग्री हटा दी गई है, ढकने वाली सामग्री समतल हो गई है और दोनों हुड बंद हैं।"
+    },
+    {
+      "key": "t_ad85bcf2",
+      "source": "Hood alignment",
+      "text": "हुड का संरेखण"
+    },
+    {
+      "key": "t_df908b48",
+      "source": "Cover height maintained at 6-7 cm",
+      "text": "कवर की ऊँचाई 6-7 सेमी बनाए रखी गई"
+    },
+    {
+      "key": "t_0d9cc9d9",
+      "source": "Gap making completed",
+      "text": "गैप बनाने का काम पूरा हुआ"
+    },
+    {
+      "key": "t_7cf48fda",
+      "source": "Channel made properly",
+      "text": "चैनल ठीक से बनाया गया"
+    },
+    {
+      "key": "t_8e02004a",
+      "source": "No side flame",
+      "text": "कोई साइड फ्लेम नहीं"
+    },
+    {
+      "key": "t_84611353",
+      "source": "No loose tools",
+      "text": "कोई ढीले औज़ार नहीं"
+    },
+    {
+      "key": "t_b88ad378",
+      "source": "No hard boulders left behind",
+      "text": "कोई कठोर टुकड़े पीछे नहीं छूटे"
+    },
+    {
+      "key": "t_3e051177",
+      "source": "Housekeeping completed",
+      "text": "हाउसकीपिंग पूरी हुई"
+    },
+    {
+      "key": "t_3a1e7b32",
+      "source": "<color=#F5E038><b>[LEVELLING]</b></color>",
+      "text": "<color=#F5E038><b>[समतल किया जा रहा है]</b></color>"
+    },
+    {
+      "key": "t_e7ea4251",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  Housekeeping completed",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  हाउसकीपिंग पूरी हुई"
+    },
+    {
+      "key": "t_a862fb6b",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Bamboo is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में बाँस का उपयोग नहीं होता। कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_2e3c9eda",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  Cover height maintained at 6-7 cm",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  कवर की ऊँचाई 6-7 सेमी बनाए रखी गई"
+    },
+    {
+      "key": "t_3eda90ec",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Wrench is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में रिंच का उपयोग नहीं होता। कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_c491d129",
+      "source": "Score: 82% Status: PASS",
+      "text": ""
+    },
+    {
+      "key": "t_f37e716c",
+      "source": "RETRY QUIZ  ↺",
+      "text": "क्विज़ दोबारा दें  ↺"
+    },
+    {
+      "key": "t_d520f962",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Iron Rod is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में लोहे की छड़ का उपयोग नहीं होता। कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_d663293e",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Spanner is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में स्पैनर का उपयोग नहीं होता। कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_243899de",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  No hard boulders left behind",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  कोई कठोर बोल्डर पीछे नहीं छूटा"
+    },
+    {
+      "key": "t_1de43275",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Wooden Stick is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में लकड़ी की छड़ी का उपयोग नहीं होता। कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_916f319e",
+      "source": "Aluminium Tray",
+      "text": "एल्युमिनियम ट्रे"
+    },
+    {
+      "key": "t_02ea41e3",
+      "source": "MOVE TO QUIZ SECTION  ➔",
+      "text": "क्विज़ अनुभाग पर जाएँ  ➔"
+    },
+    {
+      "key": "t_83299c1c",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  Hood alignment",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  हुड संरेखण"
+    },
+    {
+      "key": "t_0f3c39f9",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Crowbar is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में क्रोबार का उपयोग नहीं होता। कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_13401a7c",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  Channel made properly",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  चैनल सही ढंग से बनाया गया"
+    },
+    {
+      "key": "t_30144d16",
+      "source": "EXIT TRAINING  ✕",
+      "text": "प्रशिक्षण से बाहर निकलें  ✕"
+    },
+    {
+      "key": "t_8fd79c47",
+      "source": "<color=#8FA3B8><b>[  ]</b></color>  Gap making completed",
+      "text": "<color=#8FA3B8><b>[  ]</b></color>  गैप बनाने का काम पूरा हुआ"
+    },
+    {
+      "key": "t_6460330c",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The L-Shaped Gap Making Tool is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में L-आकार का गैप बनाने वाला औज़ार का उपयोग नहीं होता। कृपया वर्तमान चरण में दिखाया गया सही औज़ार चुनें।"
+    },
+    {
+      "key": "t_ed186e51",
+      "source": "Bamboo",
+      "text": "बाँस"
+    },
+    {
+      "key": "t_0d95df82",
+      "source": "Iron Rod",
+      "text": "लोहे की छड़"
+    },
+    {
+      "key": "t_4af79d3c",
+      "source": "L-Shaped Gap Making Tool",
+      "text": "एल-आकार का गैप मेकिंग टूल"
+    },
+    {
+      "key": "t_aace4a78",
+      "source": "Beam Top Cleaning",
+      "text": "बीम टॉप की सफाई"
+    },
+    {
+      "key": "t_7edcf27b",
+      "source": "Clean deposited bath material and dust from the beam top using the Aluminium Scraper.",
+      "text": "एल्युमिनियम स्क्रेपर से बीम टॉप पर जमी बाथ सामग्री और धूल साफ़ करें।"
+    },
+    {
+      "key": "t_9a5d55e8",
+      "source": "Hold LMB & drag scraper across beam top (0-100%)",
+      "text": "LMB दबाए रखें और स्क्रेपर को बीम टॉप पर खींचें (0-100%)"
+    },
+    {
+      "key": "t_7c3f6eb4",
+      "source": "Riser Top Cleaning",
+      "text": "राइज़र टॉप की सफाई"
+    },
+    {
+      "key": "t_09d273f2",
+      "source": "Clean deposited alumina and crust from the riser top using the scraper.",
+      "text": "स्क्रेपर से राइज़र टॉप पर जमा एल्युमिना और क्रस्ट साफ़ करें।"
+    },
+    {
+      "key": "t_39835c36",
+      "source": "Hold LMB & drag scraper across riser top (0-100%)",
+      "text": "LMB दबाए रखें और स्क्रेपर को राइज़र टॉप पर खींचें (0-100%)"
+    },
+    {
+      "key": "t_02912fdc",
+      "source": "Web Plate Cleaning",
+      "text": "वेब प्लेट की सफाई"
+    },
+    {
+      "key": "t_2379db1f",
+      "source": "Clean the web plate and ensure removed material is kept inside the pot.",
+      "text": "वेब प्लेट साफ़ करें और सुनिश्चित करें कि हटाई गई सामग्री पॉट के अंदर ही रहे।"
+    },
+    {
+      "key": "t_1474f306",
+      "source": "Hold LMB & scrape web plate area (0-100%)",
+      "text": "LMB दबाए रखें और वेब प्लेट क्षेत्र को खुरचें (0-100%)"
+    },
+    {
+      "key": "t_2ea7cb51",
+      "source": "Anode Cover Levelling",
+      "text": "एनोड कवर समतलीकरण"
+    },
+    {
+      "key": "t_583ba68a",
+      "source": "Redistribute cover material to create an even profile and maintain 6-7 cm cover height.",
+      "text": "समान प्रोफ़ाइल बनाने और 6-7 सेमी कवर ऊँचाई बनाए रखने के लिए कवर सामग्री को फिर से वितरित करें।"
+    },
+    {
+      "key": "t_6a87a20c",
+      "source": "Hold LMB & level cover to 6.0 - 7.0 cm target",
+      "text": "LMB दबाए रखें और कवर को 6.0 - 7.0 सेमी लक्ष्य तक समतल करें"
+    },
+    {
+      "key": "t_101c5e50",
+      "source": "Gap Making",
+      "text": "गैप बनाना"
+    },
+    {
+      "key": "t_30a8ca33",
+      "source": "Carve a clean continuous gap along the anode line using the L-Shaped Tool.",
+      "text": "एल-आकार के औज़ार से एनोड रेखा के साथ साफ़ और निरंतर गैप बनाएँ।"
+    },
+    {
+      "key": "t_48123795",
+      "source": "Hold LMB & drag L-Tool along gap guide line (0-100%)",
+      "text": "LMB दबाए रखें और एल-टूल को गैप गाइड रेखा के साथ खींचें (0-100%)"
+    },
+    {
+      "key": "t_9c14107a",
+      "source": "Rim Plate Cleaning",
+      "text": "रिम प्लेट की सफाई"
+    },
+    {
+      "key": "t_cb0cea2c",
+      "source": "Clean the rim plate surface around the pot shell with the scraper.",
+      "text": "स्क्रेपर से पॉट शेल के चारों ओर रिम प्लेट की सतह साफ़ करें।"
+    },
+    {
+      "key": "t_6fee3965",
+      "source": "Hold LMB & scrape rim plate (0-100%)",
+      "text": "LMB दबाए रखें और रिम प्लेट को खुरचें (0-100%)"
+    },
+    {
+      "key": "t_46d5c7f1",
+      "source": "Channel Making",
+      "text": "चैनल बनाना"
+    },
+    {
+      "key": "t_52406718",
+      "source": "Create a continuous central channel using the scraper.",
+      "text": "स्क्रेपर से एक निरंतर केंद्रीय चैनल बनाएँ।"
+    },
+    {
+      "key": "t_f84b62e5",
+      "source": "Hold LMB & carve central channel path (0-100%)",
+      "text": "LMB दबाए रखें और केंद्रीय चैनल का मार्ग बनाएँ (0-100%)"
+    },
+    {
+      "key": "t_4ac20c3e",
+      "source": "Breaker Hole Cleaning",
+      "text": "ब्रेकर होल की सफाई"
+    },
+    {
+      "key": "t_edf5ccf1",
+      "source": "Remove crust blockage and accumulated material from the breaker hole.",
+      "text": "ब्रेकर होल से क्रस्ट की रुकावट और जमा सामग्री हटाएँ।"
+    },
+    {
+      "key": "t_deb071ee",
+      "source": "Hold LMB & clear breaker hole blockage (0-100%)",
+      "text": "LMB दबाए रखें और ब्रेकर होल की रुकावट साफ़ करें (0-100%)"
+    },
+    {
+      "key": "t_481838a8",
+      "source": "Side Wall Material Handling",
+      "text": "साइड वॉल सामग्री प्रबंधन"
+    },
+    {
+      "key": "t_5953b1cb",
+      "source": "Break side-wall solids and redistribute toward the centre channel to restore the cover profile.",
+      "text": "कवर प्रोफ़ाइल बहाल करने के लिए साइड-वॉल के ठोस पदार्थ तोड़ें और उन्हें केंद्र चैनल की ओर पुनर्वितरित करें।"
+    },
+    {
+      "key": "t_94ff781b",
+      "source": "Hold LMB & redistribute side material (0-100%)",
+      "text": "LMB दबाए रखें और किनारे की सामग्री को पुनः वितरित करें (0-100%)"
+    },
+    {
+      "key": "t_90120e1f",
+      "source": "<color=#F5E038><b>[CLICK TO EQUIP]</b></color>",
+      "text": "<color=#F5E038><b>[धारण करने के लिए क्लिक करें]</b></color>"
+    },
+    {
+      "key": "t_07c8b404",
+      "source": ":</b>",
+      "text": ""
+    },
+    {
+      "key": "t_54ecb94e",
+      "source": "Workplace Introduction & Safety Overview",
+      "text": "कार्यस्थल परिचय और सुरक्षा अवलोकन"
+    },
+    {
+      "key": "t_6df50957",
+      "source": "Standard Equipment Collection (8/8 Tools Verified)",
+      "text": "मानक उपकरण संग्रह (8/8 औज़ार सत्यापित)"
+    },
+    {
+      "key": "t_70cdc8e7",
+      "source": "Assigned Pot 3308 Identification & Verification",
+      "text": "आवंटित पॉट 3308 की पहचान और सत्यापन"
+    },
+    {
+      "key": "t_8ddb0915",
+      "source": "Pre-Work Surrounding Hazard Verification",
+      "text": "कार्य-पूर्व आसपास के खतरों का सत्यापन"
+    },
+    {
+      "key": "t_e04b213d",
+      "source": "Workstation Pot Number Confirmation",
+      "text": "वर्कस्टेशन पॉट नंबर की पुष्टि"
+    },
+    {
+      "key": "t_12c59ffb",
+      "source": "Pot Hoods Door 3 & Door 2 Safely Opened",
+      "text": "पॉट हुड दरवाज़ा 3 और दरवाज़ा 2 सुरक्षित रूप से खोले गए"
+    },
+    {
+      "key": "t_16aefed3",
+      "source": "Beam Top Surface Cleaned to 100%",
+      "text": "बीम टॉप सतह 100% साफ़ की गई"
+    },
+    {
+      "key": "t_46c9011f",
+      "source": "Riser Top Deposited Material Cleared",
+      "text": "राइज़र टॉप पर जमा सामग्री हटाई गई"
+    },
+    {
+      "key": "t_1564f575",
+      "source": "Web Plate Cleaned with Internal Material Containment",
+      "text": "वेब प्लेट साफ़ की गई और सामग्री अंदर ही रखी गई"
+    },
+    {
+      "key": "t_be191092",
+      "source": "Exposed Pot Top Abnormal Conditions Identified",
+      "text": "खुले पॉट टॉप की असामान्य स्थितियाँ पहचानी गईं"
+    },
+    {
+      "key": "t_c57258ee",
+      "source": "Hard Bath Crust Broken with Hammer Strikes",
+      "text": "हैमर की चोट से कठोर बाथ क्रस्ट तोड़ा गया"
+    },
+    {
+      "key": "t_6d1cbafd",
+      "source": "Solid Bath Boulders Removed from Work Area",
+      "text": "कार्य क्षेत्र से ठोस बाथ के टुकड़े हटाए गए"
+    },
+    {
+      "key": "t_a0198bcb",
+      "source": "All Boulders Placed in Collection Trolley",
+      "text": "सभी टुकड़े संग्रह ट्रॉली में रखे गए"
+    },
+    {
+      "key": "t_df671af9",
+      "source": "Anode Cover Profile Levelled to 6-7 cm Target",
+      "text": "एनोड कवर प्रोफ़ाइल 6-7 सेमी लक्ष्य तक समतल की गई"
+    },
+    {
+      "key": "t_d20e5789",
+      "source": "L-Shaped Tool Continuous Gap Carved",
+      "text": "एल-आकार के औज़ार से निरंतर गैप बनाया गया"
+    },
+    {
+      "key": "t_bbd6bd2e",
+      "source": "Side Flare-Up Identified & Controlled with Powder",
+      "text": "साइड फ्लेयर-अप पहचाना गया और पाउडर से नियंत्रित किया गया"
+    },
+    {
+      "key": "t_b31f8e85",
+      "source": "Rim Plate Cleaned & Cleared",
+      "text": "रिम प्लेट साफ़ की गई"
+    },
+    {
+      "key": "t_9745658d",
+      "source": "Unobstructed Central Channel Created",
+      "text": "बाधा-मुक्त केंद्रीय चैनल बनाया गया"
+    },
+    {
+      "key": "t_21832b8d",
+      "source": "Breaker Hole Blockage Cleared",
+      "text": "ब्रेकर होल की रुकावट साफ़ की गई"
+    },
+    {
+      "key": "t_fedf8fb6",
+      "source": "Feeder Hole Inspected & Alumina Restored",
+      "text": "फीडर होल का निरीक्षण किया गया और एल्युमिना बहाल की गई"
+    },
+    {
+      "key": "t_3c4114a3",
+      "source": "Side Wall Solids Handled & Profile Restored",
+      "text": "साइड वॉल के ठोस पदार्थ संभाले गए और प्रोफ़ाइल बहाल हुई"
+    },
+    {
+      "key": "t_1a0853ab",
+      "source": "Workplace Housekeeping & Debris Cleared",
+      "text": "कार्यस्थल की हाउसकीपिंग और मलबा साफ़ किया गया"
+    },
+    {
+      "key": "t_bc3f3240",
+      "source": "Defect Observations & S.O.P. Actions Logged",
+      "text": "दोष अवलोकन और एसओपी कार्रवाइयाँ दर्ज की गईं"
+    },
+    {
+      "key": "t_91e7a7af",
+      "source": "All Pot Hoods Closed and Aligned Flush",
+      "text": "सभी पॉट हुड बंद और समतल संरेखित किए गए"
+    },
+    {
+      "key": "t_05633480",
+      "source": "Final Quality & Safety Gates Validated",
+      "text": "अंतिम गुणवत्ता और सुरक्षा गेट सत्यापित किए गए"
+    },
+    {
+      "key": "t_7f17f3df",
+      "source": "SHOW RESULT  ➔",
+      "text": "परिणाम दिखाएँ  ➔"
+    },
+    {
+      "key": "t_7ec01fa7",
+      "source": "Pot Redressing Assessment Result",
+      "text": "पॉट रीड्रेसिंग मूल्यांकन परिणाम"
+    },
+    {
+      "key": "t_7e9afd80",
+      "source": "Safety Helmet",
+      "text": "सुरक्षा हेलमेट"
+    },
+    {
+      "key": "t_de534f33",
+      "source": "Safety Shoes",
+      "text": "सुरक्षा जूते"
+    },
+    {
+      "key": "t_94c07815",
+      "source": "Face Shield",
+      "text": "फेस शील्ड"
+    },
+    {
+      "key": "t_1476a75b",
+      "source": "Dust Mask",
+      "text": "डस्ट मास्क"
+    },
+    {
+      "key": "t_f7edb357",
+      "source": "Safety Goggles",
+      "text": "सेफ्टी गॉगल्स"
+    },
+    {
+      "key": "t_54cfcc48",
+      "source": "Bala Clava",
+      "text": "बालाक्लावा"
+    },
+    {
+      "key": "t_38b1c2d0",
+      "source": "Alu Safe",
+      "text": "एलू सेफ"
+    },
+    {
+      "key": "t_457e083e",
+      "source": "Leg Guard",
+      "text": "लेग गार्ड"
+    },
+    {
+      "key": "t_e8ecfa3a",
+      "source": "Observation 1: Damaged Pot Hood",
+      "text": "अवलोकन 1: क्षतिग्रस्त पॉट हुड"
+    },
+    {
+      "key": "t_a08e5d80",
+      "source": "During pot top inspection, you observe a severely warped and cracked pot hood on the adjacent section.",
+      "text": "पॉट टॉप निरीक्षण के दौरान आप पास के हिस्से में एक बुरी तरह मुड़ा हुआ और टूटा हुआ पॉट हुड देखते हैं।"
+    },
+    {
+      "key": "t_733c50b2",
+      "source": "Ignore and continue normal redressing",
+      "text": "अनदेखा करें और सामान्य रीड्रेसिंग जारी रखें"
+    },
+    {
+      "key": "t_3702e2d5",
+      "source": "Replace the damaged hood immediately before starting operation",
+      "text": "संचालन शुरू करने से पहले क्षतिग्रस्त हुड को तुरंत बदलें"
+    },
+    {
+      "key": "t_709d214c",
+      "source": "Use scrap wire to bind the cracked hood",
+      "text": "टूटे हुड को बाँधने के लिए स्क्रैप तार का उपयोग करें"
+    },
+    {
+      "key": "t_864604da",
+      "source": "Leave hood completely open during operation",
+      "text": "संचालन के दौरान हुड को पूरी तरह खुला छोड़ दें"
+    },
+    {
+      "key": "t_a4ef5242",
+      "source": "Correct! Damaged hoods must be replaced to ensure safe fume extraction and temperature integrity.",
+      "text": "सही! सुरक्षित धुआँ निकासी और तापमान की अखंडता के लिए क्षतिग्रस्त हुड बदले जाने चाहिए।"
+    },
+    {
+      "key": "t_953f4cdf",
+      "source": "Incorrect. Damaged hoods must be replaced immediately to maintain fume capture standards.",
+      "text": "गलत। धुआँ संग्रहण मानकों को बनाए रखने के लिए क्षतिग्रस्त हुड तुरंत बदले जाने चाहिए।"
+    },
+    {
+      "key": "t_ba9a1bd7",
+      "source": "Observation 2: Misaligned Pot Hood Enclosure",
+      "text": "अवलोकन 2: गलत संरेखित पॉट हुड एनक्लोज़र"
+    },
+    {
+      "key": "t_312a1fb8",
+      "source": "A pot hood is closed but misaligned with a 5 cm air gap at the top rim.",
+      "text": "एक पॉट हुड बंद है लेकिन गलत संरेखित है और ऊपरी किनारे पर 5 सेमी हवा का अंतर है।"
+    },
+    {
+      "key": "t_dbf6d5a0",
+      "source": "Re-align and seat the hood flush to ensure zero gap",
+      "text": "हुड को दोबारा संरेखित करें और बिना किसी अंतर के समतल बैठाएँ"
+    },
+    {
+      "key": "t_dafae678",
+      "source": "Leave it as it allows fresh air into the pot",
+      "text": "इसे वैसे ही छोड़ दें क्योंकि इससे पॉट में ताज़ी हवा आती है"
+    },
+    {
+      "key": "t_3529432d",
+      "source": "Cover the gap with loose alumina powder",
+      "text": "अंतर को ढीले एल्युमिना पाउडर से ढक दें"
+    },
+    {
+      "key": "t_250e2948",
+      "source": "Kick the hood into position while standing on the rim",
+      "text": "किनारे पर खड़े होकर हुड को लात मारकर जगह पर बैठाएँ"
+    },
+    {
+      "key": "t_c71e0d7c",
+      "source": "Correct! Proper alignment and flush sealing are mandatory to prevent toxic gas escape.",
+      "text": "सही! विषैली गैस के रिसाव को रोकने के लिए सही संरेखण और समतल सीलिंग अनिवार्य है।"
+    },
+    {
+      "key": "t_4135a0e1",
+      "source": "Incorrect. The hood must be safely re-aligned flush with no gaps.",
+      "text": "गलत। हुड को सुरक्षित रूप से बिना किसी अंतर के समतल संरेखित किया जाना चाहिए।"
+    },
+    {
+      "key": "t_ee228e5f",
+      "source": "Observation 3: Bent Web Plate",
+      "text": "अवलोकन 3: मुड़ी हुई वेब प्लेट"
+    },
+    {
+      "key": "t_f1d9797f",
+      "source": "The web plate structure shows visible deformation and bending near the beam connection.",
+      "text": "वेब प्लेट संरचना में बीम कनेक्शन के पास स्पष्ट विकृति और मोड़ दिखाई देता है।"
+    },
+    {
+      "key": "t_19761a81",
+      "source": "Strike it with a heavy hammer to straighten it",
+      "text": "इसे सीधा करने के लिए भारी हथौड़े से मारें"
+    },
+    {
+      "key": "t_42d9b14e",
+      "source": "Inform Technical In-Charge and log the defect for maintenance",
+      "text": "तकनीकी प्रभारी को सूचित करें और रखरखाव के लिए दोष दर्ज करें"
+    },
+    {
+      "key": "t_78a4db4e",
+      "source": "Cover the bend with alumina and ignore",
+      "text": "मोड़ को एल्युमिना से ढककर अनदेखा करें"
+    },
+    {
+      "key": "t_f3c6b427",
+      "source": "Cut off the bent portion",
+      "text": "मुड़े हुए हिस्से को काट दें"
+    },
+    {
+      "key": "t_83afc2db",
+      "source": "Correct! Structural defects must be immediately reported to the Technical In-Charge.",
+      "text": "सही! संरचनात्मक दोषों की सूचना तुरंत तकनीकी प्रभारी को दी जानी चाहिए।"
+    },
+    {
+      "key": "t_684d7ca6",
+      "source": "Incorrect. Structural deformations must be logged and reported to Technical In-Charge.",
+      "text": "गलत। संरचनात्मक विकृतियों को दर्ज करके तकनीकी प्रभारी को सूचित किया जाना चाहिए।"
+    },
+    {
+      "key": "t_37eba953",
+      "source": "Observation 4: Shop Floor to Catwalk Gap",
+      "text": "अवलोकन 4: शॉप फ्लोर और कैटवॉक के बीच अंतर"
+    },
+    {
+      "key": "t_a58c3c72",
+      "source": "You observe a gap hazard between the shop floor plate and the catwalk edge.",
+      "text": "आप शॉप फ्लोर प्लेट और कैटवॉक के किनारे के बीच एक अंतर का खतरा देखते हैं।"
+    },
+    {
+      "key": "t_5c8de647",
+      "source": "Step over it without informing anyone",
+      "text": "किसी को बताए बिना उसे लाँघ जाएँ"
+    },
+    {
+      "key": "t_14caccab",
+      "source": "Immediately inform Shift In-Charge and place safety barricade",
+      "text": "तुरंत शिफ्ट प्रभारी को सूचित करें और सुरक्षा बैरिकेड लगाएँ"
+    },
+    {
+      "key": "t_ea7caf29",
+      "source": "Place a loose wooden plank across the gap",
+      "text": "अंतर के ऊपर एक ढीला लकड़ी का तख्ता रख दें"
+    },
+    {
+      "key": "t_9bc4a387",
+      "source": "Throw waste material into the gap",
+      "text": "अंतर में कचरा सामग्री फेंक दें"
+    },
+    {
+      "key": "t_ba55ff70",
+      "source": "Incorrect. Gaps must be reported to the Shift In-Charge and secured.",
+      "text": "गलत। अंतर की सूचना शिफ्ट प्रभारी को दी जानी चाहिए और उसे सुरक्षित किया जाना चाहिए।"
+    },
+    {
+      "key": "t_642e1059",
+      "source": "Hood Alignment & Seal",
+      "text": "हुड संरेखण और सील"
+    },
+    {
+      "key": "t_a52b660b",
+      "source": "Both hoods closed flush with 0 air gap",
+      "text": "दोनों हुड बिना किसी हवा के अंतर के समतल बंद"
+    },
+    {
+      "key": "t_695f2a0e",
+      "source": "Anode Cover Height",
+      "text": "एनोड कवर की ऊँचाई"
+    },
+    {
+      "key": "t_d58287c7",
+      "source": "Uniform cover at 6.0 - 7.0 cm target height",
+      "text": "6.0 - 7.0 सेमी लक्षित ऊँचाई पर समान कवर"
+    },
+    {
+      "key": "t_133e06b7",
+      "source": "Gap Continuity",
+      "text": "गैप की निरंतरता"
+    },
+    {
+      "key": "t_68d82fb6",
+      "source": "Continuous, clean L-gap along anode line",
+      "text": "एनोड लाइन के साथ निरंतर, साफ़ L-गैप"
+    },
+    {
+      "key": "t_edfda1d0",
+      "source": "Central Channel Quality",
+      "text": "केंद्रीय चैनल की गुणवत्ता"
+    },
+    {
+      "key": "t_3ecd3795",
+      "source": "Clear, unobstructed central channel formed",
+      "text": "साफ़, बिना रुकावट वाला केंद्रीय चैनल बना"
+    },
+    {
+      "key": "t_61738119",
+      "source": "Side Flame Status",
+      "text": "साइड फ्लेम की स्थिति"
+    },
+    {
+      "key": "t_d1d98582",
+      "source": "All flare-ups completely extinguished & covered",
+      "text": "सभी लपटें पूरी तरह बुझाई और ढकी गईं"
+    },
+    {
+      "key": "t_cf6ef955",
+      "source": "Hard Boulder Removal",
+      "text": "कठोर बोल्डर हटाना"
+    },
+    {
+      "key": "t_847aa18f",
+      "source": "All bath boulders placed inside collection trolley",
+      "text": "सभी बाथ बोल्डर संग्रह ट्रॉली के अंदर रखे गए"
+    },
+    {
+      "key": "t_5ba4ff76",
+      "source": "Tool Stowage & Accounting",
+      "text": "औज़ारों का रखरखाव और गिनती"
+    },
+    {
+      "key": "t_4978a0c9",
+      "source": "All 8 tools returned safely to designated racks",
+      "text": "सभी 8 औज़ार निर्धारित रैक में सुरक्षित लौटाए गए"
+    },
+    {
+      "key": "t_48b6c8f2",
+      "source": "Workplace Housekeeping",
+      "text": "कार्यस्थल की हाउसकीपिंग"
+    },
+    {
+      "key": "t_15842710",
+      "source": "Catwalk, floor, and pot surroundings clear of debris",
+      "text": "कैटवॉक, फर्श और पॉट के आसपास का क्षेत्र मलबे से मुक्त"
+    },
+    {
+      "key": "t_2caef935",
+      "source": "Tool Selection",
+      "text": "औज़ार चयन"
+    },
+    {
+      "key": "t_6d119878",
+      "source": "Walk to the tool area. Left-click each standard pot redressing tool from the board to gather your equipment.",
+      "text": "औज़ार क्षेत्र में जाएँ। अपने उपकरण इकट्ठा करने के लिए बोर्ड से प्रत्येक मानक पॉट रीड्रेसिंग औज़ार पर बायाँ-क्लिक करें।"
+    },
+    {
+      "key": "t_c226ced0",
+      "source": "Unsafe / Non-Standard Tool!",
+      "text": "असुरक्षित / गैर-मानक औज़ार!"
+    },
+    {
+      "key": "t_f53bd6c3",
+      "source": "<b><color=#58B947>[DONE] All standard pot redressing tools collected successfully!</color></b>",
+      "text": "<b><color=#58B947>[पूर्ण] सभी मानक पॉट रीड्रेसिंग औज़ार सफलतापूर्वक एकत्र किए गए!</color></b>"
+    },
+    {
+      "key": "t_8d86128c",
+      "source": "Assigned Pot Identification",
+      "text": "निर्धारित पॉट की पहचान"
+    },
+    {
+      "key": "t_53cc65af",
+      "source": "Incorrect Pot Selected!",
+      "text": "गलत पॉट चुना गया!"
+    },
+    {
+      "key": "t_3ac98697",
+      "source": "Pre-Work Hazard Verification",
+      "text": "कार्य-पूर्व खतरा सत्यापन"
+    },
+    {
+      "key": "t_b851e906",
+      "source": "Inspect the surrounding work area before opening the pot. Check nearby anode change activity, overhead crane movement, and -3m level status.",
+      "text": "पॉट खोलने से पहले आसपास के कार्य क्षेत्र का निरीक्षण करें। पास की एनोड बदलने की गतिविधि, ऊपर क्रेन की गति और -3m स्तर की स्थिति जाँचें।"
+    },
+    {
+      "key": "t_d3c0f88b",
+      "source": "Click all 3 inspection safety points around the pot area (0/3 Verified)",
+      "text": "पॉट क्षेत्र के आसपास सभी 3 निरीक्षण सुरक्षा बिंदुओं पर क्लिक करें (0/3 सत्यापित)"
+    },
+    {
+      "key": "t_e6089c76",
+      "source": "[DONE] All pre-work area safety verifications completed! No active hazards.",
+      "text": "[पूर्ण] कार्य-पूर्व क्षेत्र की सभी सुरक्षा जाँचें पूरी हुईं! कोई सक्रिय खतरा नहीं।"
+    },
+    {
+      "key": "t_a3641678",
+      "source": "Verify Pot Number",
+      "text": "पॉट नंबर सत्यापित करें"
+    },
+    {
+      "key": "t_1b78f5c5",
+      "source": "Open Pot Hoods",
+      "text": "पॉट हुड खोलें"
+    },
+    {
+      "key": "t_49f5d99e",
+      "source": "Open only the permitted number of hoods (maximum 2 hoods). Click Door 3 first, then Door 2 to open and position safely over adjacent hood.",
+      "text": "केवल अनुमत संख्या में हुड खोलें (अधिकतम 2 हुड)। पहले डोर 3, फिर डोर 2 पर क्लिक करें और उन्हें पास के हुड के ऊपर सुरक्षित रूप से रखें।"
+    },
+    {
+      "key": "t_a6867a9a",
+      "source": "Click Door 3 to open first pot hood (Max 2 hoods allowed)",
+      "text": "पहला पॉट हुड खोलने के लिए डोर 3 पर क्लिक करें (अधिकतम 2 हुड की अनुमति)"
+    },
+    {
+      "key": "t_0a0d3f5b",
+      "source": "Safety Violation!",
+      "text": "सुरक्षा उल्लंघन!"
+    },
+    {
+      "key": "t_820d96fe",
+      "source": "Maximum of 2 hoods are permitted to be open simultaneously to maintain suction and avoid excessive heat exposure.",
+      "text": "सक्शन बनाए रखने और अत्यधिक गर्मी के संपर्क से बचने के लिए एक साथ अधिकतम 2 हुड खुले रखने की अनुमति है।"
+    },
+    {
+      "key": "t_ffa8dacf",
+      "source": "[DONE] Two hoods opened and positioned safely. Pot interior accessible.",
+      "text": "[पूर्ण] दो हुड खोले गए और सुरक्षित रूप से रखे गए। पॉट का भीतरी भाग सुलभ है।"
+    },
+    {
+      "key": "t_69db6643",
+      "source": "Pot Top Inspection",
+      "text": "पॉट टॉप निरीक्षण"
+    },
+    {
+      "key": "t_15e74d8b",
+      "source": "Inspect the exposed pot area for abnormal conditions (Hard crust, bath boulders, uneven cover, flame risk). Left-click all 4 abnormal points.",
+      "text": "खुले पॉट क्षेत्र में असामान्य स्थितियों (कठोर क्रस्ट, बाथ बोल्डर, असमान कवर, लपट का खतरा) की जाँच करें। सभी 4 असामान्य बिंदुओं पर बायाँ-क्लिक करें।"
+    },
+    {
+      "key": "t_3256acd7",
+      "source": "Identify 4 abnormal conditions inside pot (0/4 Checked)",
+      "text": "पॉट के अंदर 4 असामान्य स्थितियों की पहचान करें (0/4 जाँचे गए)"
+    },
+    {
+      "key": "t_0697329b",
+      "source": "[DONE] Pot top conditions cataloged. Proceeding to hard crust breaking.",
+      "text": "[पूर्ण] पॉट टॉप की स्थितियाँ दर्ज की गईं। कठोर क्रस्ट तोड़ने की ओर बढ़ रहे हैं।"
+    },
+    {
+      "key": "t_96e664e0",
+      "source": "Hard Crust Breaking",
+      "text": "कठोर क्रस्ट तोड़ना"
+    },
+    {
+      "key": "t_85f41db5",
+      "source": "Equip the Crust Breaking Hammer. Aim and left-click to deliver 5 controlled strikes onto the crust until broken.",
+      "text": "क्रस्ट ब्रेकिंग हैमर उठाएँ। निशाना लगाएँ और क्रस्ट टूटने तक 5 नियंत्रित चोटों के लिए बायाँ-क्लिक करें।"
+    },
+    {
+      "key": "t_5fe4bb65",
+      "source": "Click crust with Hammer to strike (0/5 Strikes)",
+      "text": "हैमर से क्रस्ट पर चोट करने के लिए क्लिक करें (0/5 चोटें)"
+    },
+    {
+      "key": "t_61304290",
+      "source": "[DONE] Hard crust broken and loosened into manageable boulders!",
+      "text": "[पूर्ण] कठोर क्रस्ट टूटकर संभालने योग्य बोल्डरों में बदल गया!"
+    },
+    {
+      "key": "t_2f3be5a8",
+      "source": "Pick up the broken hard bath boulders. Left-click a boulder on the pot to pick it up into carry mode.",
+      "text": "टूटे हुए कठोर बाथ बोल्डर उठाएँ। उठाने के लिए पॉट पर बोल्डर पर बायाँ-क्लिक करें।"
+    },
+    {
+      "key": "t_054dec6e",
+      "source": "Click a bath boulder to pick it up (0/4 Removed)",
+      "text": "बाथ बोल्डर उठाने के लिए क्लिक करें (0/4 हटाए गए)"
+    },
+    {
+      "key": "t_4ec62f8f",
+      "source": "You are already carrying a boulder! Place it in the trolley first.",
+      "text": "आप पहले से एक बोल्डर उठाए हुए हैं! पहले उसे ट्रॉली में रखें।"
+    },
+    {
+      "key": "t_0dd89335",
+      "source": "Boulder Placement in Trolley",
+      "text": "ट्रॉली में बोल्डर रखना"
+    },
+    {
+      "key": "t_3aae36ab",
+      "source": "Carry the boulder to the collection trolley and left-click the trolley to place it safely inside.",
+      "text": "बोल्डर को संग्रह ट्रॉली तक ले जाएँ और उसे सुरक्षित रूप से अंदर रखने के लिए ट्रॉली पर बायाँ-क्लिक करें।"
+    },
+    {
+      "key": "t_9e54f489",
+      "source": "[DONE] All 4 hard bath boulders safely disposed in the collection trolley!",
+      "text": "[पूर्ण] सभी 4 कठोर बाथ बोल्डर संग्रह ट्रॉली में सुरक्षित रूप से डाले गए!"
+    },
+    {
+      "key": "t_b3526912",
+      "source": "Return to the pot and pick up the next boulder.",
+      "text": "पॉट पर लौटें और अगला बोल्डर उठाएँ।"
+    },
+    {
+      "key": "t_f83a0029",
+      "source": "Side Flame Inspection",
+      "text": "साइड फ्लेम निरीक्षण"
+    },
+    {
+      "key": "t_4422f5ff",
+      "source": "Inspect the pot edge for side flare-ups. Look along the exposed edge and left-click the side flame.",
+      "text": "साइड लपटों के लिए पॉट के किनारे का निरीक्षण करें। खुले किनारे के साथ देखें और साइड फ्लेम पर बायाँ-क्लिक करें।"
+    },
+    {
+      "key": "t_21034351",
+      "source": "Identify and click the side flame flare-up",
+      "text": "साइड फ्लेम की लपट की पहचान करें और उस पर क्लिक करें"
+    },
+    {
+      "key": "t_9aec6523",
+      "source": "[DONE] Side flame identified! Initiating emergency smothering procedure.",
+      "text": "[पूर्ण] साइड फ्लेम की पहचान हुई! आपातकालीन दमन प्रक्रिया शुरू की जा रही है।"
+    },
+    {
+      "key": "t_c890cee0",
+      "source": "Side Flame Control",
+      "text": "साइड फ्लेम नियंत्रण"
+    },
+    {
+      "key": "t_d6e2b54b",
+      "source": "Pour cover bath powder onto flame (0/5 Pours)",
+      "text": "लपट पर कवर बाथ पाउडर डालें (0/5 बार)"
+    },
+    {
+      "key": "t_287fa145",
+      "source": "[DONE] Side flame completely extinguished and cover restored!",
+      "text": "[पूर्ण] साइड फ्लेम पूरी तरह बुझ गई और कवर बहाल किया गया!"
+    },
+    {
+      "key": "t_730a3713",
+      "source": "Feeder Hole & Air Burn Inspection",
+      "text": "फीडर होल और एयर बर्न निरीक्षण"
+    },
+    {
+      "key": "t_65255b17",
+      "source": "Inspect feeder hole area for air burn or alumina deficiency. Click the feeder zone to apply cover protection.",
+      "text": "एयर बर्न या एल्युमिना की कमी के लिए फीडर होल क्षेत्र का निरीक्षण करें। कवर सुरक्षा लगाने के लिए फीडर ज़ोन पर क्लिक करें।"
+    },
+    {
+      "key": "t_a7e6a2f8",
+      "source": "Click feeder hole inspection point",
+      "text": "फीडर होल निरीक्षण बिंदु पर क्लिक करें"
+    },
+    {
+      "key": "t_c3bf2c2d",
+      "source": "[DONE] Feeder hole cleared of blockage and alumina cover restored!",
+      "text": "[पूर्ण] फीडर होल की रुकावट साफ़ हुई और एल्युमिना कवर बहाल किया गया!"
+    },
+    {
+      "key": "t_4f698882",
+      "source": "Clear all loose hazards, bath fragments, bamboo pieces, and scrap from the catwalk and floor.",
+      "text": "कैटवॉक और फर्श से सभी ढीले खतरे, बाथ के टुकड़े, बाँस के टुकड़े और कबाड़ हटाएँ।"
+    },
+    {
+      "key": "t_4cb27ebc",
+      "source": "Click loose hazards and debris around workplace to clear (0/5 Cleared)",
+      "text": "साफ़ करने के लिए कार्यस्थल के आसपास ढीले खतरों और मलबे पर क्लिक करें (0/5 साफ़)"
+    },
+    {
+      "key": "t_667609ad",
+      "source": "[DONE] All housekeeping hazards cleared from catwalk and floor!",
+      "text": "[पूर्ण] कैटवॉक और फर्श से सभी हाउसकीपिंग खतरे साफ़ किए गए!"
+    },
+    {
+      "key": "t_14cbd1f9",
+      "source": "Observation & Fault Reporting",
+      "text": "अवलोकन और दोष रिपोर्टिंग"
+    },
+    {
+      "key": "t_7c9edf04",
+      "source": "Review workplace defects encountered during pot inspection and select the correct standard operating response.",
+      "text": "पॉट निरीक्षण के दौरान मिले कार्यस्थल दोषों की समीक्षा करें और सही मानक संचालन प्रतिक्रिया चुनें।"
+    },
+    {
+      "key": "t_12873d09",
+      "source": "[DONE] All observation scenarios resolved with standard operating procedure!",
+      "text": "[पूर्ण] सभी अवलोकन परिदृश्य मानक संचालन प्रक्रिया से हल किए गए!"
+    },
+    {
+      "key": "t_0a768a40",
+      "source": "Close and Align Hoods",
+      "text": "हुड बंद करें और संरेखित करें"
+    },
+    {
+      "key": "t_aa158f42",
+      "source": "Restore pot enclosure after activity. Click Door 2 first, then Door 3 to close and align flush.",
+      "text": "गतिविधि के बाद पॉट एनक्लोज़र बहाल करें। पहले डोर 2, फिर डोर 3 पर क्लिक करके उन्हें बंद और समतल संरेखित करें।"
+    },
+    {
+      "key": "t_469d5b71",
+      "source": "Click Door 2 to close first pot hood",
+      "text": "पहला पॉट हुड बंद करने के लिए डोर 2 पर क्लिक करें"
+    },
+    {
+      "key": "t_d3b902d3",
+      "source": "Door 2 closed. Now click Door 3 to close and align final hood.",
+      "text": "डोर 2 बंद हुआ। अब अंतिम हुड बंद और संरेखित करने के लिए डोर 3 पर क्लिक करें।"
+    },
+    {
+      "key": "t_9a42dd80",
+      "source": "[DONE] All pot hoods closed and aligned flush. Enclosure secured.",
+      "text": "[पूर्ण] सभी पॉट हुड बंद और समतल संरेखित किए गए। एनक्लोज़र सुरक्षित है।"
+    },
+    {
+      "key": "t_73bfb1e4",
+      "source": "Final Quality & Safety Inspection",
+      "text": "अंतिम गुणवत्ता और सुरक्षा निरीक्षण"
+    },
+    {
+      "key": "t_8c230c74",
+      "source": "Perform final verification against standard operating criteria. Check and confirm all 8 quality gates.",
+      "text": "मानक संचालन मानदंडों के विरुद्ध अंतिम सत्यापन करें। सभी 8 गुणवत्ता द्वारों की जाँच और पुष्टि करें।"
+    },
+    {
+      "key": "t_071994cb",
+      "source": "[DONE] Final quality inspection approved! All 8 standards verified.",
+      "text": "[पूर्ण] अंतिम गुणवत्ता निरीक्षण स्वीकृत! सभी 8 मानक सत्यापित।"
+    },
+    {
+      "key": "t_0215b641",
+      "source": "Inspection Incomplete",
+      "text": "निरीक्षण अधूरा"
+    },
+    {
+      "key": "t_9bbf8e62",
+      "source": "Please verify and check all 8 inspection criteria before submitting.",
+      "text": "जमा करने से पहले कृपया सभी 8 निरीक्षण मानदंडों की जाँच और सत्यापन करें।"
+    },
+    {
+      "key": "t_7726e339",
+      "source": "Step {0} of {1}",
+      "text": "चरण {0} / {1}"
+    },
+    {
+      "key": "t_048ad5d7",
+      "source": "STEP {0:D2} / {1:D2}",
+      "text": "चरण {0:D2} / {1:D2}"
+    },
+    {
+      "key": "t_30323325",
+      "source": "Question {0} / {1}",
+      "text": "प्रश्न {0} / {1}"
+    },
+    {
+      "key": "t_6bdf6b0d",
+      "source": "{0} / {1} correct",
+      "text": "{0} / {1} सही"
+    },
+    {
+      "key": "t_18e1bfbb",
+      "source": "Score: <b>{0}%</b>\nStatus:",
+      "text": "स्कोर: <b>{0}%</b>\nस्थिति:"
+    },
+    {
+      "key": "t_268180d9",
+      "source": "Pass mark is {0}%. Review the procedure and retry the quiz.",
+      "text": "उत्तीर्ण अंक {0}% है। प्रक्रिया की समीक्षा करें और क्विज़ दोबारा दें।"
+    },
+    {
+      "key": "t_b7021ee6",
+      "source": "Before completion, verify every item ({0} / {1} verified).",
+      "text": "पूर्ण करने से पहले हर आइटम सत्यापित करें ({0} / {1} सत्यापित)।"
+    },
+    {
+      "key": "t_e030c290",
+      "source": "<color=#E84C4C><b>Incorrect.</b></color>  Correct answer: <b>{0}</b>",
+      "text": "<color=#E84C4C><b>गलत।</b></color>  सही उत्तर: <b>{0}</b>"
+    },
+    {
+      "key": "t_dc9c2718",
+      "source": "<color=#FF4444>⚠️ <b>Incorrect Selection: {0}!</b></color>\n<color=#FFFFFF>Please locate and select the <b>{1}</b> on the shelf.</color>",
+      "text": "<color=#FF4444>⚠️ <b>गलत चयन: {0}!</b></color>\n<color=#FFFFFF>कृपया शेल्फ पर <b>{1}</b> ढूँढें और उसे चुनें।</color>"
+    },
+    {
+      "key": "t_0fba6b6d",
+      "source": "[VERIFIED]",
+      "text": "[सत्यापित]"
+    },
+    {
+      "key": "t_6d599276",
+      "source": "(click to verify)",
+      "text": "(सत्यापित करने के लिए क्लिक करें)"
+    },
+    {
+      "key": "t_9a949a4b",
+      "source": "<color=#58B947><b>Correct!</b></color>",
+      "text": "<color=#58B947><b>सही!</b></color>"
+    },
+    {
+      "key": "t_658e59cb",
+      "source": "<color=#58B947><b>PASS</b></color>",
+      "text": "<color=#58B947><b>उत्तीर्ण</b></color>"
+    },
+    {
+      "key": "t_efd31b86",
+      "source": "<color=#E84C4C><b>FAIL</b></color>",
+      "text": "<color=#E84C4C><b>अनुत्तीर्ण</b></color>"
+    },
+    {
+      "key": "t_01f86dd7",
+      "source": "All items verified. Move to the quiz section.",
+      "text": "सभी आइटम सत्यापित। क्विज़ अनुभाग पर जाएँ।"
+    },
+    {
+      "key": "t_6aa755a5",
+      "source": "Well done. You have completed the Pot Redressing training.",
+      "text": "शाबाश। आपने पॉट रीड्रेसिंग प्रशिक्षण पूरा कर लिया है।"
+    },
+    {
+      "key": "t_3d5c45fe",
+      "source": "the correct equipment",
+      "text": "सही उपकरण"
+    },
+    {
+      "key": "t_274b1c78",
+      "source": "<b><color=#66CCFF>Look Around</color></b> \\nHold the Right Mouse Button and drag the mouse to rotate the view.\\n\\n<b><color=#66CCFF>Move Around</color></b>\\nUse W, A, S, D or the Arrow Keys to move through the environment.\\nPress E to rotate right and Q to rotate left.\\n\\n<b><color=#58B947>Interact</color></b>\\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "<b><color=#66CCFF>चारों ओर देखें</color></b>\\nदृश्य घुमाने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें।\\n\\n<b><color=#66CCFF>घूमें</color></b>\\nवातावरण में चलने के लिए W, A, S, D या ऐरो कीज़ का उपयोग करें।\\nदाएँ घूमने के लिए E और बाएँ घूमने के लिए Q दबाएँ।\\n\\n<b><color=#58B947>इंटरैक्ट करें</color></b>\\nहाइलाइट की गई वस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "t_d86f42fd",
+      "source": "Pot Redressing and Operational Procedures",
+      "text": "पॉट रीड्रेसिंग और संचालन प्रक्रियाएँ"
+    },
+    {
+      "key": "t_aa6ce24f",
+      "source": "Review the mandatory safety protocols and operational objectives before entering the Pot Line work area. \\n\\nEnsure that all required safety criteria are met before and throughout the inspection and maintenance process.",
+      "text": "पॉट लाइन कार्य क्षेत्र में प्रवेश करने से पहले अनिवार्य सुरक्षा प्रोटोकॉल और संचालन उद्देश्यों की समीक्षा करें। \\n\\nसुनिश्चित करें कि निरीक्षण और रखरखाव प्रक्रिया से पहले और उसके दौरान सभी आवश्यक सुरक्षा मानदंड पूरे हों।"
+    },
+    {
+      "key": "t_ec88aab2",
+      "source": "Completed",
+      "text": "पूर्ण"
+    },
+    {
+      "key": "t_f0688bcc",
+      "source": "Open Hoods : 1 / 2",
+      "text": "हुड खोलें : 1 / 2"
+    },
+    {
+      "key": "t_c6530dd5",
+      "source": "Open Hoods : 2 / 2",
+      "text": "हुड खोलें : 2 / 2"
+    },
+    {
+      "key": "t_b836f905",
+      "source": "Tools Selection : 1 / 5",
+      "text": "औज़ार चयन : 1 / 5"
+    },
+    {
+      "key": "t_7c19b15c",
+      "source": "Tools Selection : 2 / 5",
+      "text": "औज़ार चयन : 2 / 5"
+    },
+    {
+      "key": "t_49eabb5f",
+      "source": "Tools Selection : 3 / 5",
+      "text": "औज़ार चयन : 3 / 5"
+    },
+    {
+      "key": "t_90ffe976",
+      "source": "Tools Selection : 4 / 5",
+      "text": "औज़ार चयन : 4 / 5"
+    },
+    {
+      "key": "t_c71ad4b9",
+      "source": "Tools Selection : 5 / 5",
+      "text": "औज़ार चयन : 5 / 5"
+    },
+    {
+      "key": "t_6bd8f3b3",
+      "source": "Pot Redressing : 1 / 5",
+      "text": "पॉट रीड्रेसिंग : 1 / 5"
+    },
+    {
+      "key": "t_8c535dd6",
+      "source": "Pot Redressing : 2 / 5",
+      "text": "पॉट रीड्रेसिंग : 2 / 5"
+    },
+    {
+      "key": "t_cf156d19",
+      "source": "Pot Redressing : 3 / 5",
+      "text": "पॉट रीड्रेसिंग : 3 / 5"
+    },
+    {
+      "key": "t_1b703d3c",
+      "source": "Pot Redressing : 4 / 5",
+      "text": "पॉट रीड्रेसिंग : 4 / 5"
+    },
+    {
+      "key": "t_c67c2dbf",
+      "source": "Pot Redressing : 5 / 5",
+      "text": "पॉट रीड्रेसिंग : 5 / 5"
+    },
+    {
+      "key": "t_15e28886",
+      "source": "Close Hoods : 1 / 2",
+      "text": "हुड बंद करें : 1 / 2"
+    },
+    {
+      "key": "t_cc130e43",
+      "source": "Close Hoods : 2 / 2",
+      "text": "हुड बंद करें : 2 / 2"
+    },
+    {
+      "key": "t_3d7a0bbc",
+      "source": "The selected item is not authorized for Pot Redressing operations. Use only certified standard tools.",
+      "text": "चुनी गई वस्तु पॉट रीड्रेसिंग संचालन के लिए अधिकृत नहीं है। केवल प्रमाणित मानक औज़ारों का ही उपयोग करें।"
+    },
+    {
+      "key": "t_1046963f",
+      "source": "Collected: {0} ({1}/7 Board Tools gathered)",
+      "text": "एकत्र किया: {0} ({1}/7 बोर्ड औज़ार इकट्ठे हुए)"
+    },
+    {
+      "key": "t_2dceb010",
+      "source": "Step 5: Select L-Shaped Tool",
+      "text": "चरण 5: एल-आकार का औज़ार चुनें"
+    },
+    {
+      "key": "t_b366d772",
+      "source": "Select the L-Shaped Tool used to make the gap along the anode line.",
+      "text": "एनोड रेखा के साथ गैप बनाने के लिए उपयोग होने वाला एल-आकार का औज़ार चुनें।"
+    },
+    {
+      "key": "t_673e23cb",
+      "source": "Step 14: Clean the Side Plate and Catwalk",
+      "text": "चरण 14: साइड प्लेट और कैटवॉक की सफाई करें"
+    },
+    {
+      "key": "t_c6d0093a",
+      "source": "Click the Aluminium Scraper in the tools panel again to scrape and clean the side plate and the catwalk.",
+      "text": "साइड प्लेट और कैटवॉक को खुरचकर साफ़ करने के लिए टूल पैनल में एल्युमिनियम स्क्रेपर पर फिर से क्लिक करें।"
+    },
+    {
+      "key": "t_1d4c77a1",
+      "source": "Final Cleaning : 1 / 1",
+      "text": "अंतिम सफाई : 1 / 1"
+    },
+    {
+      "key": "t_42488d44",
+      "source": "Clean the side plate and catwalk with the Aluminium Scraper",
+      "text": "एल्युमिनियम स्क्रेपर से साइड प्लेट और कैटवॉक साफ़ करें"
+    },
+    {
+      "key": "t_e86beb61",
+      "source": "<color=#F5E038><b>[CLEANING]</b></color>",
+      "text": "<color=#F5E038><b>[सफाई हो रही है]</b></color>"
+    },
+    {
+      "key": "t_1e8bfe17",
+      "source": "Step 7: Plate Cleaning",
+      "text": "चरण 7: प्लेट की सफाई"
+    },
+    {
+      "key": "t_c392e111",
+      "source": "Select the Aluminium Scraper from the tools panel to perform Riser Cleaning, Rim Plate Cleaning, and Deck Plate Cleaning. Ensure that all removed material falls back into the pot during the cleaning process.",
+      "text": "राइज़र की सफाई, रिम प्लेट की सफाई और डेक प्लेट की सफाई करने के लिए टूल पैनल से एल्युमिनियम स्क्रेपर चुनें। सुनिश्चित करें कि सफाई के दौरान हटाई गई सारी सामग्री वापस पॉट में गिरे।"
+    },
+    {
+      "key": "t_16f283c9",
+      "source": "Step 14: Clean the Side Shell and Catwalk",
+      "text": "चरण 14: साइड शेल और कैटवॉक की सफाई करें"
+    },
+    {
+      "key": "t_98b05b88",
+      "source": "Click the Aluminium Scraper in the tools panel again to scrape and clean the side shell and the catwalk.",
+      "text": "साइड शेल और कैटवॉक को खुरचकर साफ़ करने के लिए टूल पैनल में एल्युमिनियम स्क्रेपर पर फिर से क्लिक करें।"
+    },
+    {
+      "key": "t_706c0e60",
+      "source": "What is the main purpose of Pot Redressing?",
+      "text": "पॉट रीड्रेसिंग का मुख्य उद्देश्य क्या है?"
+    },
+    {
+      "key": "t_eeee2345",
+      "source": "Increase metal production",
+      "text": "धातु उत्पादन बढ़ाना"
+    },
+    {
+      "key": "t_cfcee098",
+      "source": "Maintain proper anode covering and thermal balance",
+      "text": "एनोड कवरिंग और थर्मल संतुलन बनाए रखना"
+    },
+    {
+      "key": "t_03544db3",
+      "source": "Clean pot shell only",
+      "text": "केवल पॉट शेल की सफाई करना"
+    },
+    {
+      "key": "t_c0b4c720",
+      "source": "Reduce manpower",
+      "text": "जनशक्ति कम करना"
+    },
+    {
+      "key": "t_17ffd24c",
+      "source": "How many hoods can be opened at a time during redressing?",
+      "text": "रीड्रेसिंग के दौरान एक समय में कितने हुड खोले जा सकते हैं?"
+    },
+    {
+      "key": "t_93553d4a",
+      "source": "1 Hood",
+      "text": "1 हुड"
+    },
+    {
+      "key": "t_d5123da2",
+      "source": "2 Hoods",
+      "text": "2 हुड"
+    },
+    {
+      "key": "t_05b496dd",
+      "source": "3 Hoods",
+      "text": "3 हुड"
+    },
+    {
+      "key": "t_4d3ecb54",
+      "source": "4 Hoods",
+      "text": "4 हुड"
+    },
+    {
+      "key": "t_9cec7741",
+      "source": "Which tool is used for making a gap between the yoke and anode cover?",
+      "text": "योक और एनोड कवर के बीच गैप बनाने के लिए किस औज़ार का उपयोग किया जाता है?"
+    },
+    {
+      "key": "t_a9fbf55b",
+      "source": "Crow Bar",
+      "text": "क्रो बार"
+    },
+    {
+      "key": "t_b33369bc",
+      "source": "L-shaped gap making tool",
+      "text": "एल-आकार का गैप मेकिंग टूल"
+    },
+    {
+      "key": "t_8ff381a5",
+      "source": "Scraper",
+      "text": "स्क्रेपर"
+    },
+    {
+      "key": "t_fb8e32bf",
+      "source": "Before starting redressing, the operator should collect the:",
+      "text": "रीड्रेसिंग शुरू करने से पहले ऑपरेटर को क्या एकत्र करना चाहिए:"
+    },
+    {
+      "key": "t_dc75ab84",
+      "source": "Pot Voltage Report",
+      "text": "पॉट वोल्टेज रिपोर्ट"
+    },
+    {
+      "key": "t_68fdcc86",
+      "source": "Redressing Schedule",
+      "text": "रीड्रेसिंग शेड्यूल"
+    },
+    {
+      "key": "t_6692eaf3",
+      "source": "Maintenance Permit",
+      "text": "मेंटेनेंस परमिट"
+    },
+    {
+      "key": "t_4f4870b3",
+      "source": "Tap Schedule",
+      "text": "टैप शेड्यूल"
+    },
+    {
+      "key": "t_fc2f8f56",
+      "source": "What should be done if side flames are observed?",
+      "text": "यदि साइड फ्लेम दिखाई दें तो क्या करना चाहिए?"
+    },
+    {
+      "key": "t_2fce6d0f",
+      "source": "Ignore them",
+      "text": "उन्हें अनदेखा करें"
+    },
+    {
+      "key": "t_96997aac",
+      "source": "Cover them with covering material",
+      "text": "उन्हें ढकने वाली सामग्री से ढकें"
+    },
+    {
+      "key": "t_b6ed3fd1",
+      "source": "Open all hoods",
+      "text": "सभी हुड खोलें"
+    },
+    {
+      "key": "t_d179ec7b",
+      "source": "Add water",
+      "text": "पानी डालें"
+    },
+    {
+      "key": "t_f7ac6e2b",
+      "source": "Which PPE is mandatory during Pot Redressing?",
+      "text": "पॉट रीड्रेसिंग के दौरान कौन सा पीपीई अनिवार्य है?"
+    },
+    {
+      "key": "t_e7614432",
+      "source": "Helmet only",
+      "text": "केवल हेलमेट"
+    },
+    {
+      "key": "t_361be193",
+      "source": "Safety shoes",
+      "text": "सुरक्षा जूते"
+    },
+    {
+      "key": "t_6c67e5d3",
+      "source": "Full Molten Material PPE Set",
+      "text": "पूर्ण मोल्टन मटेरियल पीपीई सेट"
+    },
+    {
+      "key": "t_51787916",
+      "source": "Cotton Gloves Only",
+      "text": "केवल सूती दस्ताने"
+    },
+    {
+      "key": "t_17cd8bd0",
+      "source": "Which of the following is not allowed during redressing?",
+      "text": "रीड्रेसिंग के दौरान निम्न में से कौन सी क्रिया अनुमत नहीं है?"
+    },
+    {
+      "key": "t_f938f5c0",
+      "source": "Using scraper of levelling",
+      "text": "समतलीकरण के लिए स्क्रेपर का उपयोग करना"
+    },
+    {
+      "key": "t_50345fca",
+      "source": "Cleaning rim plate",
+      "text": "रिम प्लेट की सफाई करना"
+    },
+    {
+      "key": "t_42036601",
+      "source": "Standing on deck plate while hoods are open",
+      "text": "हुड खुले होने पर डेक प्लेट पर खड़े होना"
+    },
+    {
+      "key": "t_a3501149",
+      "source": "Closing side flames",
+      "text": "साइड फ्लेम बंद करना"
+    },
+    {
+      "key": "t_3db35b9d",
+      "source": "What should be checked before starting Pot Redressing?",
+      "text": "पॉट रीड्रेसिंग शुरू करने से पहले क्या जाँचना चाहिए?"
+    },
+    {
+      "key": "t_78ad665e",
+      "source": "Cafeteria working",
+      "text": "कैफेटेरिया का संचालन"
+    },
+    {
+      "key": "t_0ac8cd14",
+      "source": "Ensure no adjacent work such as Anode Change or Beam Raising is in progress",
+      "text": "सुनिश्चित करें कि एनोड चेंज या बीम रेज़िंग जैसा कोई आस-पास का कार्य प्रगति पर नहीं है"
+    },
+    {
+      "key": "t_591de371",
+      "source": "Attendance Sheet",
+      "text": "उपस्थिति पत्रक"
+    },
+    {
+      "key": "t_ef118bf6",
+      "source": "PTM Fuel Level",
+      "text": "पीटीएम ईंधन स्तर"
+    },
+    {
+      "key": "t_933dd09b",
+      "source": "During Redressing, no person should work within:",
+      "text": "रीड्रेसिंग के दौरान किसी भी व्यक्ति को कितनी दूरी के भीतर काम नहीं करना चाहिए:"
+    },
+    {
+      "key": "t_2e2a237d",
+      "source": "1 meter",
+      "text": "1 मीटर"
+    },
+    {
+      "key": "t_f8ccf54d",
+      "source": "2 meters",
+      "text": "2 मीटर"
+    },
+    {
+      "key": "t_b3ccda54",
+      "source": "3 meters",
+      "text": "3 मीटर"
+    },
+    {
+      "key": "t_7f943607",
+      "source": "4 meters",
+      "text": "4 मीटर"
+    },
+    {
+      "key": "t_d17a6b48",
+      "source": "What should be done after completing anode group redressing?",
+      "text": "एनोड ग्रुप की रीड्रेसिंग पूरी होने के बाद क्या करना चाहिए?"
+    },
+    {
+      "key": "t_5ca11bd9",
+      "source": "Leave hoods open",
+      "text": "हुड खुले छोड़ दें"
+    },
+    {
+      "key": "t_7971ca5b",
+      "source": "Clean rim plate, make channel, and close hoods",
+      "text": "रिम प्लेट साफ़ करें, चैनल बनाएँ और हुड बंद करें"
+    },
+    {
+      "key": "t_c41c4b3b",
+      "source": "Remove all covering",
+      "text": "सभी कवरिंग हटा दें"
+    },
+    {
+      "key": "t_c4b69038",
+      "source": "Stop work immediately",
+      "text": "काम तुरंत रोक दें"
+    },
+    {
+      "key": "t_c2cbb7c0",
+      "source": "Step 1: First Riser Cleaning",
+      "text": "चरण 1: फर्स्ट राइज़र की सफाई"
+    },
+    {
+      "key": "t_302f349b",
+      "source": "Scrape the First Riser so the deposited material falls back into the pot.",
+      "text": "फर्स्ट राइज़र को खुरचें ताकि जमी हुई सामग्री वापस पॉट में गिर जाए।"
+    },
+    {
+      "key": "t_46c1f59c",
+      "source": "First Riser Cleaning : 33%",
+      "text": "फर्स्ट राइज़र की सफाई : 33%"
+    },
+    {
+      "key": "t_47c8e69f",
+      "source": "First Riser Cleaning : 67%",
+      "text": "फर्स्ट राइज़र की सफाई : 67%"
+    },
+    {
+      "key": "t_e7284191",
+      "source": "First Riser Cleaning : 100%",
+      "text": "फर्स्ट राइज़र की सफाई : 100%"
+    },
+    {
+      "key": "t_5db3dc2e",
+      "source": "Step 2: Beam Top Cleaning",
+      "text": "चरण 2: बीम टॉप की सफाई"
+    },
+    {
+      "key": "t_0107d63e",
+      "source": "Scrape the Beam Top so the deposited material falls back into the pot.",
+      "text": "बीम टॉप को खुरचें ताकि जमी हुई सामग्री वापस पॉट में गिर जाए।"
+    },
+    {
+      "key": "t_b3a0f22f",
+      "source": "Beam Top Cleaning : 33%",
+      "text": "बीम टॉप की सफाई : 33%"
+    },
+    {
+      "key": "t_796c165c",
+      "source": "Beam Top Cleaning : 67%",
+      "text": "बीम टॉप की सफाई : 67%"
+    },
+    {
+      "key": "t_5d88ccfc",
+      "source": "Beam Top Cleaning : 100%",
+      "text": "बीम टॉप की सफाई : 100%"
+    },
+    {
+      "key": "t_ddb57c1d",
+      "source": "Step 3: Web Plate Cleaning",
+      "text": "चरण 3: वेब प्लेट की सफाई"
+    },
+    {
+      "key": "t_b388ebec",
+      "source": "Scrape the Web Plate so the deposited material falls back into the pot.",
+      "text": "वेब प्लेट को खुरचें ताकि जमी हुई सामग्री वापस पॉट में गिर जाए।"
+    },
+    {
+      "key": "t_c9f7fabb",
+      "source": "Web Plate Cleaning : 20%",
+      "text": "वेब प्लेट की सफाई : 20%"
+    },
+    {
+      "key": "t_53daeedd",
+      "source": "Web Plate Cleaning : 40%",
+      "text": "वेब प्लेट की सफाई : 40%"
+    },
+    {
+      "key": "t_956f52c7",
+      "source": "Web Plate Cleaning : 60%",
+      "text": "वेब प्लेट की सफाई : 60%"
+    },
+    {
+      "key": "t_904079d9",
+      "source": "Web Plate Cleaning : 80%",
+      "text": "वेब प्लेट की सफाई : 80%"
+    },
+    {
+      "key": "t_b2a28e60",
+      "source": "Web Plate Cleaning : 100%",
+      "text": "वेब प्लेट की सफाई : 100%"
+    },
+    {
+      "key": "t_90f79807",
+      "source": "Step 4: Deck Plate Cleaning",
+      "text": "चरण 4: डेक प्लेट की सफाई"
+    },
+    {
+      "key": "t_2c94dc07",
+      "source": "Scrape the Deck Plate to remove the remaining material evenly.",
+      "text": "बची हुई सामग्री को समान रूप से हटाने के लिए डेक प्लेट को खुरचें।"
+    },
+    {
+      "key": "t_d43f96e4",
+      "source": "Deck Plate Cleaning : 33%",
+      "text": "डेक प्लेट की सफाई : 33%"
+    },
+    {
+      "key": "t_14596a07",
+      "source": "Deck Plate Cleaning : 67%",
+      "text": "डेक प्लेट की सफाई : 67%"
+    },
+    {
+      "key": "t_ed2a5a69",
+      "source": "Deck Plate Cleaning : 100%",
+      "text": "डेक प्लेट की सफाई : 100%"
+    },
+    {
+      "key": "t_7d8fb4b2",
+      "source": "The Crust Breaking Hammer is breaking the hard crust. Break it into loose pieces so the big crust boulders can be removed.",
+      "text": "क्रस्ट ब्रेकिंग हैमर कठोर क्रस्ट को तोड़ रहा है। इसे ढीले टुकड़ों में तोड़ें ताकि बड़े क्रस्ट के टुकड़े हटाए जा सकें।"
+    },
+    {
+      "key": "t_b7b10e7b",
+      "source": "Crust Breaking : 25%",
+      "text": "क्रस्ट तोड़ना : 25%"
+    },
+    {
+      "key": "t_83ccfa25",
+      "source": "Continue striking the hard crust with the Crust Breaking Hammer.",
+      "text": "क्रस्ट ब्रेकिंग हैमर से कठोर क्रस्ट पर प्रहार जारी रखें।"
+    },
+    {
+      "key": "t_8440a0ab",
+      "source": "Crust Breaking : 50%",
+      "text": "क्रस्ट तोड़ना : 50%"
+    },
+    {
+      "key": "t_7d7c32a8",
+      "source": "Crust Breaking : 75%",
+      "text": "क्रस्ट तोड़ना : 75%"
+    },
+    {
+      "key": "t_a90d48fa",
+      "source": "Final strike. The hard crust is now broken into loose pieces.",
+      "text": "अंतिम प्रहार। कठोर क्रस्ट अब ढीले टुकड़ों में टूट गया है।"
+    },
+    {
+      "key": "t_7011aa57",
+      "source": "Crust Breaking : 100%",
+      "text": "क्रस्ट तोड़ना : 100%"
+    },
+    {
+      "key": "t_5e938d42",
+      "source": "Step 9: Make the Gap (L-Shaped Tool)",
+      "text": "चरण 9: गैप बनाएँ (L-आकार का औज़ार)"
+    },
+    {
+      "key": "t_a653f351",
+      "source": "Click the L-Shaped Gap Making Tool in the tools panel to create the proper gap between the yoke and the cover material.",
+      "text": "योक और ढकने वाली सामग्री के बीच सही गैप बनाने के लिए टूल पैनल में L-आकार के गैप मेकिंग टूल पर क्लिक करें।"
+    },
+    {
+      "key": "t_1fb0bc8a",
+      "source": "The green end of the L-Shaped Gap Making Tool is creating the gap between the yoke and the cover material.",
+      "text": "L-आकार के गैप मेकिंग टूल का हरा सिरा योक और ढकने वाली सामग्री के बीच गैप बना रहा है।"
+    },
+    {
+      "key": "t_c19e1b16",
+      "source": "Gap Making : 25%",
+      "text": "गैप बनाना : 25%"
+    },
+    {
+      "key": "t_0a6f561e",
+      "source": "Continue tapping with the green end of the L-Shaped Gap Making Tool to open up the gap.",
+      "text": "गैप खोलने के लिए L-आकार के गैप मेकिंग टूल के हरे सिरे से थपथपाना जारी रखें।"
+    },
+    {
+      "key": "t_bbe09e16",
+      "source": "Gap Making : 50%",
+      "text": "गैप बनाना : 50%"
+    },
+    {
+      "key": "t_42a5d599",
+      "source": "Gap Making : 75%",
+      "text": "गैप बनाना : 75%"
+    },
+    {
+      "key": "t_6d3f6994",
+      "source": "Final tap. The proper gap between the yoke and the cover material is now created.",
+      "text": "अंतिम थपथपाहट। योक और ढकने वाली सामग्री के बीच सही गैप अब बन गया है।"
+    },
+    {
+      "key": "t_996b6f34",
+      "source": "Gap Making : 100%",
+      "text": "गैप बनाना : 100%"
+    },
+    {
+      "key": "t_1e9d93d9",
+      "source": "Step 10: Level the Covering Material",
+      "text": "चरण 10: ढकने वाली सामग्री को समतल करें"
+    },
+    {
+      "key": "t_1f8cf4e5",
+      "source": "The Aluminium Scraper is levelling the covering material. Keep scraping to spread it evenly across the surface.",
+      "text": "एल्युमिनियम स्क्रेपर ढकने वाली सामग्री को समतल कर रहा है। उसे सतह पर समान रूप से फैलाने के लिए खुरचना जारी रखें।"
+    },
+    {
+      "key": "t_f16d5fcf",
+      "source": "Levelling : 14%",
+      "text": "समतल करना : 14%"
+    },
+    {
+      "key": "t_a864562b",
+      "source": "Levelling : 29%",
+      "text": "समतल करना : 29%"
+    },
+    {
+      "key": "t_9abc2517",
+      "source": "Levelling : 43%",
+      "text": "समतल करना : 43%"
+    },
+    {
+      "key": "t_4e3d1288",
+      "source": "Levelling : 57%",
+      "text": "समतल करना : 57%"
+    },
+    {
+      "key": "t_a75d6528",
+      "source": "Levelling : 71%",
+      "text": "समतल करना : 71%"
+    },
+    {
+      "key": "t_eb6932aa",
+      "source": "Levelling : 86%",
+      "text": "समतल करना : 86%"
+    },
+    {
+      "key": "t_98945e53",
+      "source": "Levelling : 100%",
+      "text": "समतल करना : 100%"
+    },
+    {
+      "key": "t_4f7b806a",
+      "source": "Step 11: Place Aluminium Tray on the Catwalk",
+      "text": "चरण 11: एल्युमिनियम ट्रे को कैटवॉक पर रखें"
+    },
+    {
+      "key": "t_71966a0b",
+      "source": "Click the Aluminium Tray in the tools panel. The tray is placed in the catwalk area in front of Hood 2.",
+      "text": "टूल पैनल में एल्युमिनियम ट्रे पर क्लिक करें। ट्रे को हुड 2 के सामने कैटवॉक क्षेत्र में रखा जाता है।"
+    },
+    {
+      "key": "t_b82e3324",
+      "source": "Step 12: Remove Excess Material",
+      "text": "चरण 12: अतिरिक्त सामग्री हटाएँ"
+    },
+    {
+      "key": "t_eb518596",
+      "source": "Pick the Aluminium Shovel from the tools panel. Dump all the excess material in the aluminium tray and do not throw excess material on the catwalk.",
+      "text": "टूल पैनल से एल्युमिनियम बेलचा उठाएँ। सारी अतिरिक्त सामग्री एल्युमिनियम ट्रे में डालें और अतिरिक्त सामग्री को कैटवॉक पर न फेंकें।"
+    },
+    {
+      "key": "t_353de130",
+      "source": "Gently pour the bath powder from the pot into the aluminium tray. Pour 1 of 3.",
+      "text": "पॉट से बाथ पाउडर को धीरे से एल्युमिनियम ट्रे में डालें। डालना 1 / 3।"
+    },
+    {
+      "key": "t_5c111fe4",
+      "source": "Excess Material Removal : 33%",
+      "text": "अतिरिक्त सामग्री हटाना : 33%"
+    },
+    {
+      "key": "t_db987a01",
+      "source": "Gently pour the bath powder from the pot into the aluminium tray. Pour 2 of 3.",
+      "text": "पॉट से बाथ पाउडर को धीरे से एल्युमिनियम ट्रे में डालें। डालना 2 / 3।"
+    },
+    {
+      "key": "t_9c2af307",
+      "source": "Excess Material Removal : 67%",
+      "text": "अतिरिक्त सामग्री हटाना : 67%"
+    },
+    {
+      "key": "t_d7394c1a",
+      "source": "Gently pour the bath powder from the pot into the aluminium tray. Pour 3 of 3.",
+      "text": "पॉट से बाथ पाउडर को धीरे से एल्युमिनियम ट्रे में डालें। डालना 3 / 3।"
+    },
+    {
+      "key": "t_bc050569",
+      "source": "Excess Material Removal : 100%",
+      "text": "अतिरिक्त सामग्री हटाना : 100%"
+    },
+    {
+      "key": "t_27d177fd",
+      "source": "Step 13: Move the Boulders to the Ash Bucket",
+      "text": "चरण 13: बोल्डरों को ऐश बकेट में रखें"
+    },
+    {
+      "key": "t_dff9200f",
+      "source": "The camera moves to the ash bucket. Click on the highlighted boulders to lift them and place them into the ash bucket.",
+      "text": "कैमरा ऐश बकेट की ओर जाता है। हाइलाइट किए गए बोल्डरों पर क्लिक करके उन्हें उठाएँ और ऐश बकेट में रखें।"
+    },
+    {
+      "key": "t_2407c018",
+      "source": "Boulders Cleared : 0%",
+      "text": "हटाए गए बोल्डर : 0%"
+    },
+    {
+      "key": "t_e1fdfae5",
+      "source": "The boulders are placed in the ash bucket. The camera returns to the standing position.",
+      "text": "बोल्डर ऐश बकेट में रख दिए गए हैं। कैमरा खड़े होने की स्थिति में लौट आता है।"
+    },
+    {
+      "key": "t_83a7955d",
+      "source": "Boulders Cleared : 100%",
+      "text": "हटाए गए बोल्डर : 100%"
+    },
+    {
+      "key": "t_4a6f1da3",
+      "source": "Step 14: Close the First Hood",
+      "text": "चरण 14: पहला हुड बंद करें"
+    },
+    {
+      "key": "t_75229b86",
+      "source": "Step 15: Close the Second Hood",
+      "text": "चरण 15: दूसरा हुड बंद करें"
+    },
+    {
+      "key": "t_7d218a0b",
+      "source": "Step 16: Clean the Side Shell and Catwalk",
+      "text": "चरण 16: साइड शेल और कैटवॉक की सफाई करें"
+    },
+    {
+      "key": "t_6a6642af",
+      "source": "The Aluminium Scraper is cleaning the catwalk. Scrape off the remaining material from the catwalk.",
+      "text": "एल्युमिनियम स्क्रेपर कैटवॉक साफ़ कर रहा है। कैटवॉक से बची हुई सामग्री खुरच दें।"
+    },
+    {
+      "key": "t_4bee022f",
+      "source": "Catwalk Cleaning : 14%",
+      "text": "कैटवॉक की सफाई : 14%"
+    },
+    {
+      "key": "t_01a7c40b",
+      "source": "Catwalk Cleaning : 29%",
+      "text": "कैटवॉक की सफाई : 29%"
+    },
+    {
+      "key": "t_753bfdf7",
+      "source": "Catwalk Cleaning : 43%",
+      "text": "कैटवॉक की सफाई : 43%"
+    },
+    {
+      "key": "t_a7808068",
+      "source": "Catwalk Cleaning : 57%",
+      "text": "कैटवॉक की सफाई : 57%"
+    },
+    {
+      "key": "t_81dd3e08",
+      "source": "Catwalk Cleaning : 71%",
+      "text": "कैटवॉक की सफाई : 71%"
+    },
+    {
+      "key": "t_c4abd70a",
+      "source": "Catwalk Cleaning : 86%",
+      "text": "कैटवॉक की सफाई : 86%"
+    },
+    {
+      "key": "t_b1146033",
+      "source": "Catwalk Cleaning : 100%",
+      "text": "कैटवॉक की सफाई : 100%"
+    },
+    {
+      "key": "t_b20529bc",
+      "source": "L-Tool",
+      "text": "L-टूल"
+    },
+    {
+      "key": "t_70c99051",
+      "source": "WELCOME TO PRACTICE",
+      "text": "प्रैक्टिस में आपका स्वागत है"
+    },
+    {
+      "key": "t_7eb08857",
+      "source": "Apply what you learned in training. Complete each task on your own.",
+      "text": "प्रशिक्षण में जो सीखा उसे लागू करें। हर कार्य स्वयं पूरा करें।"
+    },
+    {
+      "key": "t_0ca98d44",
+      "source": "How Practice Works",
+      "text": "प्रैक्टिस कैसे काम करता है"
+    },
+    {
+      "key": "t_c204cb40",
+      "source": "<b><color=#66CCFF>Practice Mode</color></b>\nThe step instructions are hidden. Perform every task yourself.\n\n<b><color=#FFD84A>Need a hint?</color></b>\nIf you are stuck for 10 seconds the bulb button (on the right side) glows. After 5 more seconds an arrow points to it. Click the bulb to see the training instruction for the current step.\n\n<b><color=#58B947>Controls</color></b>\nRight Mouse drag: look around   |   W A S D: move   |   Left Mouse: interact",
+      "text": "<b><color=#66CCFF>प्रैक्टिस मोड</color></b>\nचरणों के निर्देश छिपे हैं। हर कार्य स्वयं करें।\n\n<b><color=#FFD84A>संकेत चाहिए?</color></b>\nयदि आप 10 सेकंड तक अटके रहते हैं तो बल्ब बटन (दाईं ओर) चमकने लगता है। 5 सेकंड बाद एक तीर उसकी ओर इशारा करता है। मौजूदा चरण का प्रशिक्षण निर्देश देखने के लिए बल्ब पर क्लिक करें।\n\n<b><color=#58B947>नियंत्रण</color></b>\nराइट माउस ड्रैग: चारों ओर देखें   |   W A S D: चलें   |   लेफ्ट माउस: इंटरैक्ट करें"
+    },
+    {
+      "key": "t_0d7fdf28",
+      "source": "Start Practice",
+      "text": "प्रैक्टिस शुरू करें"
+    },
+    {
+      "key": "t_5a067be1",
+      "source": "Pot Redressing Practice",
+      "text": "पॉट रीड्रेसिंग प्रैक्टिस"
+    },
+    {
+      "key": "t_073a29e4",
+      "source": "You will now perform the complete pot redressing process on your own, from tool selection to final inspection.\n\nUse the bulb button whenever you need a hint, then click Start Practice to begin.",
+      "text": "अब आप टूल चयन से लेकर अंतिम निरीक्षण तक पूरी पॉट रीड्रेसिंग प्रक्रिया स्वयं करेंगे।\n\nसंकेत की आवश्यकता होने पर बल्ब बटन का उपयोग करें, फिर शुरू करने के लिए प्रैक्टिस शुरू करें पर क्लिक करें।"
+    },
+    {
+      "key": "t_53cc9185",
+      "source": "Practice Task",
+      "text": "प्रैक्टिस कार्य"
+    },
+    {
+      "key": "t_766fe5f6",
+      "source": "Complete this task on your own.\nStuck? Tap the bulb for a hint.",
+      "text": "यह कार्य स्वयं पूरा करें।\nअटक गए? संकेत के लिए बल्ब दबाएँ।"
+    },
+    {
+      "key": "t_891a3eb8",
+      "source": "HINT",
+      "text": "संकेत"
+    },
+    {
+      "key": "t_5fe880c0",
+      "source": "Hints appear once the task starts.",
+      "text": "कार्य शुरू होने पर संकेत दिखाई देंगे।"
+    },
+    {
+      "key": "t_4285c2b8",
+      "source": "PPE CHECKLIST",
+      "text": "पीपीई चेकलिस्ट"
+    },
+    {
+      "key": "t_12a09e36",
+      "source": "Wear Your PPE",
+      "text": "अपना पीपीई पहनें"
+    },
+    {
+      "key": "t_bae1d4e5",
+      "source": "Pick up each PPE item from the cabinet and wear it. You can choose them in any order.",
+      "text": "अलमारी से प्रत्येक पीपीई सामान उठाएँ और पहनें। आप उन्हें किसी भी क्रम में चुन सकते हैं।"
+    },
+    {
+      "key": "t_ada286c9",
+      "source": "Worn {0} of {1}",
+      "text": "{0} / {1} पहने गए"
+    },
+    {
+      "key": "t_307b4c07",
+      "source": "POT REDRESSING TRAINING COMPLETED",
+      "text": "पॉट रीड्रेसिंग प्रशिक्षण पूर्ण"
+    },
+    {
+      "key": "t_a9c17b49",
+      "source": "Well done. Try Practice mode to apply what you have learned.",
+      "text": "बहुत बढ़िया। जो सीखा उसे लागू करने के लिए प्रैक्टिस मोड आज़माएँ।"
+    },
+    {
+      "key": "t_385b4422",
+      "source": "BACK TO MODE SELECT",
+      "text": "मोड चयन पर वापस जाएँ"
+    },
+    {
+      "key": "t_4dd205b9",
+      "source": "PRACTICE COMPLETED",
+      "text": "प्रैक्टिस पूर्ण"
+    },
+    {
+      "key": "t_c20c3a7d",
+      "source": "Would you like to go back to Mode Select?",
+      "text": "क्या आप मोड चयन पर वापस जाना चाहेंगे?"
+    },
+    {
+      "key": "t_79836105",
+      "source": "EXIT",
+      "text": "बाहर निकलें"
+    },
+    {
+      "key": "t_969dcd4f",
+      "source": "Select Your Mode",
+      "text": "अपना मोड चुनें"
+    },
+    {
+      "key": "t_885f2857",
+      "source": "Training",
+      "text": "प्रशिक्षण"
+    },
+    {
+      "key": "t_ec65ee90",
+      "source": "Practice",
+      "text": "प्रैक्टिस"
+    },
+    {
+      "key": "t_050fc870",
+      "source": "Learn the process\nstep by step",
+      "text": "प्रक्रिया को\nचरण दर चरण सीखें"
+    },
+    {
+      "key": "t_10bd4591",
+      "source": "Apply your knowledge\nwith hands-on practice",
+      "text": "अपने ज्ञान को\nव्यावहारिक अभ्यास से परखें"
+    },
+    {
+      "key": "t_6c51af42",
+      "source": "{0} - coming soon.",
+      "text": "{0} - जल्द आ रहा है।"
+    },
+    {
+      "key": "t_60046831",
+      "source": "[IN USE]",
+      "text": "[उपयोग में]"
+    },
+    {
+      "key": "t_a7e5083f",
+      "source": "Select Your Tools",
+      "text": "अपने औज़ार चुनें"
+    },
+    {
+      "key": "t_9317620d",
+      "source": "Pick up each tool from the rack. You can choose them in any order.",
+      "text": "रैक से प्रत्येक औज़ार उठाएँ। आप उन्हें किसी भी क्रम में चुन सकते हैं।"
+    },
+    {
+      "key": "t_948acf44",
+      "source": "TOOLS CHECKLIST",
+      "text": "औज़ार चेकलिस्ट"
+    },
+    {
+      "key": "t_64f1b611",
+      "source": "<b><color=#66CCFF>Look Around</color></b>\nHold the Right Mouse Button and drag the mouse to rotate the view.\n\n<b><color=#58B947>Interact</color></b>\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "<b><color=#66CCFF>चारों ओर देखें</color></b>\nदृश्य घुमाने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें।\n\n<b><color=#58B947>इंटरैक्ट करें</color></b>\nहाइलाइट की गई वस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "t_b95e05a5",
+      "source": "<b><color=#66CCFF>Look Around</color></b> \\nHold the Right Mouse Button and drag the mouse to rotate the view.\\n\\n<b><color=#58B947>Interact</color></b>\\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "<b><color=#66CCFF>चारों ओर देखें</color></b>\\nदृश्य घुमाने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें।\\n\\n<b><color=#58B947>इंटरैक्ट करें</color></b>\\nहाइलाइट की गई वस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "t_3e272e58",
+      "source": "<b><color=#66CCFF>Practice Mode</color></b>\nThe step instructions are hidden. Perform every task yourself.\n\n<b><color=#FFD84A>Need a hint?</color></b>\nIf you are stuck for 10 seconds the bulb button (on the right side) glows. After 5 more seconds an arrow points to it. Click the bulb to see the training instruction for the current step.\n\n<b><color=#58B947>Controls</color></b>\nRight Mouse drag: look around   |   Left Mouse: interact",
+      "text": "<b><color=#66CCFF>प्रैक्टिस मोड</color></b>\nचरणों के निर्देश छिपे हैं। हर कार्य स्वयं करें।\n\n<b><color=#FFD84A>संकेत चाहिए?</color></b>\nयदि आप 10 सेकंड तक अटके रहते हैं तो बल्ब बटन (दाईं ओर) चमकने लगता है। 5 सेकंड बाद एक तीर उसकी ओर इशारा करता है। मौजूदा चरण का प्रशिक्षण निर्देश देखने के लिए बल्ब पर क्लिक करें।\n\n<b><color=#58B947>नियंत्रण</color></b>\nराइट माउस ड्रैग: चारों ओर देखें   |   लेफ्ट माउस: इंटरैक्ट करें"
+    },
+    {
+      "key": "t_b5408ef8",
+      "source": "Choose how you want to work through the pot redressing module.",
+      "text": "चुनें कि आप पॉट रीड्रेसिंग मॉड्यूल को कैसे करना चाहते हैं।"
+    },
+    {
+      "key": "t_84ad18e8",
+      "source": "Learn the process step by step with guided instructions and voiceover.",
+      "text": "निर्देशित मार्गदर्शन और वॉइसओवर के साथ प्रक्रिया को चरण दर चरण सीखें।"
+    },
+    {
+      "key": "t_1911ebaa",
+      "source": "Apply what you learned. Instructions are hidden, hints on request.",
+      "text": "जो सीखा है उसे लागू करें। निर्देश छिपे रहते हैं, ज़रूरत पड़ने पर संकेत मिलते हैं।"
+    },
+    {
+      "key": "p_t_5f36476c",
+      "source": "Approach the pot. Click on the highlighted hood to open it.",
+      "text": "पॉट के पास जाएँ। हुड पर क्लिक करके उसे खोलें।"
+    },
+    {
+      "key": "p_t_21fdc0de",
+      "source": "Click on the next highlighted hood to open it and get full access to the pot.",
+      "text": "अगले हुड पर क्लिक करके उसे खोलें और पॉट तक पूरी पहुँच पाएँ।"
+    },
+    {
+      "key": "p_t_36a255fc",
+      "source": "Click on the highlighted hood to close it.",
+      "text": "हुड पर क्लिक करके उसे बंद करें।"
+    },
+    {
+      "key": "p_t_dff9200f",
+      "source": "The camera moves to the ash bucket. Click on the highlighted boulders to lift them and place them into the ash bucket.",
+      "text": "कैमरा ऐश बकेट की ओर जाता है। बोल्डरों पर क्लिक करके उन्हें उठाएँ और ऐश बकेट में रखें।"
+    },
+    {
+      "key": "p_t_64f1b611",
+      "source": "<b><color=#66CCFF>Look Around</color></b>\nHold the Right Mouse Button and drag the mouse to rotate the view.\n\n<b><color=#58B947>Interact</color></b>\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "<b><color=#66CCFF>चारों ओर देखें</color></b>\nदृश्य घुमाने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें।\n\n<b><color=#58B947>इंटरैक्ट करें</color></b>\nवस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "p_t_b95e05a5",
+      "source": "<b><color=#66CCFF>Look Around</color></b> \\nHold the Right Mouse Button and drag the mouse to rotate the view.\\n\\n<b><color=#58B947>Interact</color></b>\\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "<b><color=#66CCFF>चारों ओर देखें</color></b>\\nदृश्य घुमाने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें।\\n\\n<b><color=#58B947>इंटरैक्ट करें</color></b>\\nवस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "p_t_1196bc97",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> कृपया इस चरण का सही औज़ार चुनें।"
+    },
+    {
+      "key": "p_t_a862fb6b",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Bamboo is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में बाँस का उपयोग नहीं होता। कृपया इस चरण का सही औज़ार चुनें।"
+    },
+    {
+      "key": "p_t_3eda90ec",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Wrench is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में रिंच का उपयोग नहीं होता। कृपया इस चरण का सही औज़ार चुनें।"
+    },
+    {
+      "key": "p_t_d520f962",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Iron Rod is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में लोहे की छड़ का उपयोग नहीं होता। कृपया इस चरण का सही औज़ार चुनें।"
+    },
+    {
+      "key": "p_t_d663293e",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Spanner is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में स्पैनर का उपयोग नहीं होता। कृपया इस चरण का सही औज़ार चुनें।"
+    },
+    {
+      "key": "p_t_1de43275",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Wooden Stick is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में लकड़ी की छड़ी का उपयोग नहीं होता। कृपया इस चरण का सही औज़ार चुनें।"
+    },
+    {
+      "key": "p_t_0f3c39f9",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The Crowbar is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में क्रोबार का उपयोग नहीं होता। कृपया इस चरण का सही औज़ार चुनें।"
+    },
+    {
+      "key": "p_t_6460330c",
+      "source": "<color=#FF4444><b>Incorrect tool selected!</b></color> The L-Shaped Gap Making Tool is not used for this step. Please select the correct tool shown in the current step.",
+      "text": "<color=#FF4444><b>गलत औज़ार चुना गया!</b></color> इस चरण में L-आकार का गैप बनाने वाला औज़ार का उपयोग नहीं होता। कृपया इस चरण का सही औज़ार चुनें।"
+    }
+  ],
+  "voices": [
+    {
+      "key": "PPE_00_ControlsGuide",
+      "source": "VIRTUAL REALITY & 3D CONTROLS. Follow the control guide below to learn how to navigate and interact with the environment. Controller Guide. Look Around\nHold the Right Mouse Button and drag the mouse to rotate the view.\n\nMove Around\nUse W, A, S, D or the Arrow Keys to move through the environment.\nPress E to rotate right and Q to rotate left.\n\nInteract\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "वर्चुअल रियलिटी और 3D नियंत्रण। पर्यावरण में नेविगेट करने और उससे इंटरैक्ट करने का तरीका सीखने के लिए नीचे दी गई नियंत्रण गाइड का पालन करें। इधर-उधर देखने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें। चलने के लिए W, A, S, D या ऐरो कीज़ का उपयोग करें। दाएँ घूमने के लिए E और बाएँ घूमने के लिए Q दबाएँ। चुनी जाने वाली वस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "PPE_00_PotRedressingIntro",
+      "source": "VEDANTA ALUMINIUM — POTLINE OPERATIONS. PPE TRAINING & POT REDRESSING. Review the mandatory PPE protocol and training objectives below. Personal Protective Equipment (PPE) is essential for protecting workers from heat, sparks, molten metal, dust, and other hazards during potline operations.\n\nBefore starting the task:\n• Wear the required safety helmet.\n• Use safety goggles or a face shield to protect the eyes and face.\n• Wear heat-resistant gloves.\n• Use protective clothing / molten-metal protection suit.\n• Wear safety shoes and required leg protection.\n• Use a respirator when instructed for dust or fumes.\n\nImportant: Always inspect PPE before use and replace any damaged or unsuitable equipment.\n\nObjective: Select and wear all required PPE correctly before entering the work area or starting the pot redressing activity.",
+      "text": "वेदांता एल्युमिनियम, पॉटलाइन संचालन। पीपीई प्रशिक्षण और पॉट रीड्रेसिंग। नीचे दिए गए अनिवार्य पीपीई प्रोटोकॉल और प्रशिक्षण उद्देश्यों की समीक्षा करें। व्यक्तिगत सुरक्षा उपकरण यानी पीपीई पॉटलाइन संचालन के दौरान गर्मी, चिंगारियों, पिघली धातु, धूल और अन्य खतरों से श्रमिकों की रक्षा के लिए आवश्यक है। काम शुरू करने से पहले: आवश्यक सुरक्षा हेलमेट पहनें। आँखों और चेहरे की सुरक्षा के लिए सुरक्षा चश्मे या फेस शील्ड का उपयोग करें। गर्मी-रोधी दस्ताने पहनें। सुरक्षात्मक कपड़े या पिघली धातु से बचाने वाला सूट पहनें। सुरक्षा जूते और आवश्यक पैर की सुरक्षा पहनें। निर्देश मिलने पर धूल या धुएँ के लिए रेस्पिरेटर का उपयोग करें। महत्वपूर्ण: उपयोग से पहले हमेशा पीपीई का निरीक्षण करें और क्षतिग्रस्त या अनुपयुक्त उपकरण बदल दें। उद्देश्य: कार्य क्षेत्र में प्रवेश करने या पॉट रीड्रेसिंग गतिविधि शुरू करने से पहले सभी आवश्यक पीपीई को सही ढंग से चुनें और पहनें।"
+    },
+    {
+      "key": "PPE_01_EquipHelmet",
+      "source": "Inspect the cabinet shelves and select the standard safety helmet.",
+      "text": "अलमारी की शेल्फ़ों को देखें और मानक सुरक्षा हेलमेट चुनें।"
+    },
+    {
+      "key": "PPE_02_EquipShoes",
+      "source": "Select the heat-resistant industrial safety shoes on the lower rack.",
+      "text": "निचले रैक पर रखे गर्मी-रोधी औद्योगिक सुरक्षा जूते चुनें।"
+    },
+    {
+      "key": "PPE_03_EquipFaceShield",
+      "source": "Select the face shield to protect against radiant heat.",
+      "text": "विकिरण ऊष्मा से बचाव के लिए फेस शील्ड चुनें।"
+    },
+    {
+      "key": "PPE_04_EquipDustMask",
+      "source": "Select the particulate dust mask respirator.",
+      "text": "कणीय धूल से बचाने वाला डस्ट मास्क रेस्पिरेटर चुनें।"
+    },
+    {
+      "key": "PPE_05_EquipGloves",
+      "source": "Select the heavy-duty thermal heat-resistant gloves.",
+      "text": "भारी-भरकम थर्मल गर्मी-रोधी दस्ताने चुनें।"
+    },
+    {
+      "key": "PPE_06_EquipSafetyGoggles",
+      "source": "Select the safety goggles for close eye protection.",
+      "text": "आँखों की नज़दीकी सुरक्षा के लिए सेफ्टी गॉगल्स चुनें।"
+    },
+    {
+      "key": "PPE_07_EquipBalaclava",
+      "source": "Select the flame-retardant balaclava hood.",
+      "text": "आग-रोधी बालाक्लावा हुड चुनें।"
+    },
+    {
+      "key": "PPE_08_EquipAluSafe",
+      "source": "Select the aluminized thermal protection Alu Safe coat.",
+      "text": "एल्युमिनाइज़्ड थर्मल सुरक्षा वाला एलू सेफ कोट चुनें।"
+    },
+    {
+      "key": "PPE_09_EquipLegGuard",
+      "source": "Select the thermal leg guard protection.",
+      "text": "थर्मल लेग गार्ड सुरक्षा चुनें।"
+    },
+    {
+      "key": "PPE_11_Complete",
+      "source": "All mandatory Personal Protective Equipment items have been properly equipped and verified. Now you are to move to the workplace.",
+      "text": "सभी अनिवार्य व्यक्तिगत सुरक्षा उपकरण सही ढंग से पहने और सत्यापित किए जा चुके हैं। अब आप कार्यस्थल की ओर जाएँ।"
+    },
+    {
+      "key": "PPE_WrongTool",
+      "source": "",
+      "text": "यह सही उपकरण नहीं है। कृपया वर्तमान चरण में दिखाया गया सही उपकरण चुनें।"
+    },
+    {
+      "key": "PotPC_05_OpenHood6",
+      "source": "Approach the pot. Click on the highlighted hood to open it.",
+      "text": "पॉट के पास जाएँ। हाइलाइट किए गए हुड पर क्लिक करके उसे खोलें।"
+    },
+    {
+      "key": "PotPC_06_OpenHood7",
+      "source": "Click on the next highlighted hood to open it and get full access to the pot.",
+      "text": "अगले हाइलाइट किए गए हुड पर क्लिक करके उसे खोलें और पॉट तक पूरी पहुँच पाएँ।"
+    },
+    {
+      "key": "PotPC_01_SelectScraper",
+      "source": "Inspect the tools rack and select the Aluminium Scraper used for web plate cleaning.",
+      "text": "औज़ार रैक को देखें और वेब प्लेट की सफाई में उपयोग होने वाला एल्युमिनियम स्क्रेपर चुनें।"
+    },
+    {
+      "key": "PotPC_02_SelectHammer",
+      "source": "Select the Crust Breaking Hammer used to break the hard crust.",
+      "text": "कठोर क्रस्ट तोड़ने के लिए उपयोग होने वाला क्रस्ट ब्रेकिंग हैमर चुनें।"
+    },
+    {
+      "key": "PotPC_03_SelectShovel",
+      "source": "Select the Aluminium Shovel used to remove the excess material.",
+      "text": "अतिरिक्त सामग्री हटाने के लिए उपयोग होने वाला एल्युमिनियम बेलचा चुनें।"
+    },
+    {
+      "key": "PotPC_04_SelectTray",
+      "source": "Select the Aluminium Tray used to collect the excess material.",
+      "text": "अतिरिक्त सामग्री इकट्ठा करने के लिए उपयोग होने वाली एल्युमिनियम ट्रे चुनें।"
+    },
+    {
+      "key": "Pot_00_RedressingIntro",
+      "source": "",
+      "text": "पॉट रीड्रेसिंग और संचालन प्रक्रियाएँ। पॉट लाइन कार्य क्षेत्र में प्रवेश करने से पहले अनिवार्य सुरक्षा प्रोटोकॉल और संचालन उद्देश्यों की समीक्षा करें। सुनिश्चित करें कि निरीक्षण और रखरखाव प्रक्रिया से पहले और उसके दौरान सभी आवश्यक सुरक्षा मानदंड पूरे हों।"
+    },
+    {
+      "key": "PotPC_08_CrustBreaking",
+      "source": "Click the Crust Breaking Hammer in the tools panel to break the hard crust and remove the big crust boulders.",
+      "text": "कठोर क्रस्ट तोड़ने और बड़े क्रस्ट के टुकड़े हटाने के लिए टूल पैनल में क्रस्ट ब्रेकिंग हैमर पर क्लिक करें।"
+    },
+    {
+      "key": "PotPC_09_PlaceTray",
+      "source": "Click the Aluminium Tray in the tools panel. The tray is placed in the catwalk area in front of Hood 2.",
+      "text": "टूल पैनल में एल्युमिनियम ट्रे पर क्लिक करें। ट्रे को हुड 2 के सामने कैटवॉक क्षेत्र में रखा जाता है।"
+    },
+    {
+      "key": "PotPC_10_ExcessMaterial",
+      "source": "Pick the Aluminium Shovel from the tools panel. Dump all the excess material in the aluminium tray and do not throw excess material on the catwalk.",
+      "text": "टूल पैनल से एल्युमिनियम बेलचा उठाएँ। सारी अतिरिक्त सामग्री एल्युमिनियम ट्रे में डालें और अतिरिक्त सामग्री को कैटवॉक पर न फेंकें।"
+    },
+    {
+      "key": "PotPC_07_WebPlateCleaning",
+      "source": "Select the Aluminium Scraper from the tools panel to perform Riser Cleaning, Rim Plate Cleaning, and Deck Plate Cleaning. Ensure that all removed material falls back into the pot during the cleaning process.",
+      "text": "राइज़र की सफाई, रिम प्लेट की सफाई और डेक प्लेट की सफाई करने के लिए टूल पैनल से एल्युमिनियम स्क्रेपर चुनें। सुनिश्चित करें कि सफाई के दौरान हटाई गई सारी सामग्री वापस पॉट में गिरे।"
+    },
+    {
+      "key": "PotPC_18_LevelMaterial",
+      "source": "Click the Aluminium Scraper in the tools panel again to spread the covering material evenly across the anode.",
+      "text": "ढकने वाली सामग्री को एनोड पर समान रूप से फैलाने के लिए टूल पैनल में फिर से एल्युमिनियम स्क्रेपर पर क्लिक करें।"
+    },
+    {
+      "key": "PotPC_11_CloseHood6",
+      "source": "Click on the highlighted hood to close it.",
+      "text": "हाइलाइट किए गए हुड पर क्लिक करके उसे बंद करें।"
+    },
+    {
+      "key": "PotPC_12_CloseHood7",
+      "source": "Click on the remaining open hood to close the pot.",
+      "text": "पॉट बंद करने के लिए शेष खुले हुड पर क्लिक करें।"
+    },
+    {
+      "key": "PotPC_13_Completed",
+      "source": "Congratulations! The pot redressing activity has been completed successfully. The web plate is cleaned, the hard crust is broken, the excess material is removed, the covering material is levelled and both hoods are closed.",
+      "text": "बधाई हो! पॉट रीड्रेसिंग गतिविधि सफलतापूर्वक पूरी हो गई है। वेब प्लेट साफ़ हो गई है, कठोर क्रस्ट टूट गया है, अतिरिक्त सामग्री हटा दी गई है, ढकने वाली सामग्री समतल हो गई है और दोनों हुड बंद हैं।"
+    },
+    {
+      "key": "PotPC_14_Checklist",
+      "source": "",
+      "text": "कृपया पूर्णता सूची की हर वस्तु पर क्लिक करके उसे सत्यापित करें।"
+    },
+    {
+      "key": "PotPC_15_Quiz",
+      "source": "",
+      "text": "अब क्विज़ का प्रत्येक प्रश्न पढ़ें और सही उत्तर चुनें।"
+    },
+    {
+      "key": "PotPC_16_Pass",
+      "source": "",
+      "text": "बधाई हो! आप क्विज़ में उत्तीर्ण हुए हैं।"
+    },
+    {
+      "key": "PotPC_17_Fail",
+      "source": "",
+      "text": "आप उत्तीर्ण नहीं हुए। कृपया प्रक्रिया की समीक्षा करें और दोबारा प्रयास करें।"
+    },
+    {
+      "key": "PotPC_19_BottomClean",
+      "source": "Click the Aluminium Scraper in the tools panel again to scrape and clean the side shell and the catwalk.",
+      "text": "साइड शेल और कैटवॉक को खुरचकर साफ़ करने के लिए टूल पैनल में एल्युमिनियम स्क्रेपर पर फिर से क्लिक करें।"
+    },
+    {
+      "key": "PotPC_WrongTool",
+      "source": "This is not the correct tool. Please select the correct tool shown in the current step.",
+      "text": "यह सही उपकरण नहीं है। कृपया वर्तमान चरण में दिखाया गया सही उपकरण चुनें।"
+    },
+    {
+      "key": "PotPC_20_SelectLTool",
+      "source": "Select the L-Shaped Tool used to make the gap along the anode line.",
+      "text": "एनोड रेखा के साथ गैप बनाने के लिए उपयोग होने वाला एल-आकार का औज़ार चुनें।"
+    },
+    {
+      "key": "PotQuiz_Q1",
+      "source": "Question 1 + options",
+      "text": "प्रश्न 1। पॉट रीड्रेसिंग का मुख्य उद्देश्य क्या है? विकल्प A। धातु उत्पादन बढ़ाना। विकल्प B। एनोड कवरिंग और थर्मल संतुलन बनाए रखना। विकल्प C। केवल पॉट शेल की सफाई करना। विकल्प D। जनशक्ति कम करना।"
+    },
+    {
+      "key": "PotQuiz_Q2",
+      "source": "Question 2 + options",
+      "text": "प्रश्न 2। रीड्रेसिंग के दौरान एक समय में कितने हुड खोले जा सकते हैं? विकल्प A। 1 हुड। विकल्प B। 2 हुड। विकल्प C। 3 हुड। विकल्प D। 4 हुड।"
+    },
+    {
+      "key": "PotQuiz_Q3",
+      "source": "Question 3 + options",
+      "text": "प्रश्न 3। योक और एनोड कवर के बीच गैप बनाने के लिए किस औज़ार का उपयोग किया जाता है? विकल्प A। बाँस। विकल्प B। क्रो बार। विकल्प C। एल-आकार का गैप मेकिंग टूल। विकल्प D। स्क्रेपर।"
+    },
+    {
+      "key": "PotQuiz_Q4",
+      "source": "Question 4 + options",
+      "text": "प्रश्न 4। रीड्रेसिंग शुरू करने से पहले ऑपरेटर को क्या एकत्र करना चाहिए: विकल्प A। पॉट वोल्टेज रिपोर्ट। विकल्प B। रीड्रेसिंग शेड्यूल। विकल्प C। मेंटेनेंस परमिट। विकल्प D। टैप शेड्यूल।"
+    },
+    {
+      "key": "PotQuiz_Q5",
+      "source": "Question 5 + options",
+      "text": "प्रश्न 5। यदि साइड फ्लेम दिखाई दें तो क्या करना चाहिए? विकल्प A। उन्हें अनदेखा करें। विकल्प B। उन्हें ढकने वाली सामग्री से ढकें। विकल्प C। सभी हुड खोलें। विकल्प D। पानी डालें।"
+    },
+    {
+      "key": "PotQuiz_Q6",
+      "source": "Question 6 + options",
+      "text": "प्रश्न 6। पॉट रीड्रेसिंग के दौरान कौन सा पीपीई अनिवार्य है? विकल्प A। केवल हेलमेट। विकल्प B। सुरक्षा जूते। विकल्प C। पूर्ण मोल्टन मटेरियल पीपीई सेट। विकल्प D। केवल सूती दस्ताने।"
+    },
+    {
+      "key": "PotQuiz_Q7",
+      "source": "Question 7 + options",
+      "text": "प्रश्न 7। रीड्रेसिंग के दौरान निम्न में से कौन सी क्रिया अनुमत नहीं है? विकल्प A। समतलीकरण के लिए स्क्रेपर का उपयोग करना। विकल्प B। रिम प्लेट की सफाई करना। विकल्प C। हुड खुले होने पर डेक प्लेट पर खड़े होना। विकल्प D। साइड फ्लेम बंद करना।"
+    },
+    {
+      "key": "PotQuiz_Q8",
+      "source": "Question 8 + options",
+      "text": "प्रश्न 8। पॉट रीड्रेसिंग शुरू करने से पहले क्या जाँचना चाहिए? विकल्प A। कैफेटेरिया का संचालन। विकल्प B। सुनिश्चित करें कि एनोड चेंज या बीम रेज़िंग जैसा कोई आस-पास का कार्य प्रगति पर नहीं है। विकल्प C। उपस्थिति पत्रक। विकल्प D। पीटीएम ईंधन स्तर।"
+    },
+    {
+      "key": "PotQuiz_Q9",
+      "source": "Question 9 + options",
+      "text": "प्रश्न 9। रीड्रेसिंग के दौरान किसी भी व्यक्ति को कितनी दूरी के भीतर काम नहीं करना चाहिए: विकल्प A। 1 मीटर। विकल्प B। 2 मीटर। विकल्प C। 3 मीटर। विकल्प D। 4 मीटर।"
+    },
+    {
+      "key": "PotQuiz_Q10",
+      "source": "Question 10 + options",
+      "text": "प्रश्न 10। एनोड ग्रुप की रीड्रेसिंग पूरी होने के बाद क्या करना चाहिए? विकल्प A। हुड खुले छोड़ दें। विकल्प B। रिम प्लेट साफ़ करें, चैनल बनाएँ और हुड बंद करें। विकल्प C। सभी कवरिंग हटा दें। विकल्प D। काम तुरंत रोक दें।"
+    },
+    {
+      "key": "PotPC_21_FirstRiser",
+      "source": "Scrape the First Riser so the deposited material falls back into the pot.",
+      "text": "फर्स्ट राइज़र को खुरचें ताकि जमी हुई सामग्री वापस पॉट में गिर जाए।"
+    },
+    {
+      "key": "PotPC_22_BeamTop",
+      "source": "Scrape the Beam Top so the deposited material falls back into the pot.",
+      "text": "बीम टॉप को खुरचें ताकि जमी हुई सामग्री वापस पॉट में गिर जाए।"
+    },
+    {
+      "key": "PotPC_23_WebPlate",
+      "source": "Scrape the Web Plate so the deposited material falls back into the pot.",
+      "text": "वेब प्लेट को खुरचें ताकि जमी हुई सामग्री वापस पॉट में गिर जाए।"
+    },
+    {
+      "key": "PotPC_24_DeckPlate",
+      "source": "Scrape the Deck Plate to remove the remaining material evenly.",
+      "text": "बची हुई सामग्री को समान रूप से हटाने के लिए डेक प्लेट को खुरचें।"
+    },
+    {
+      "key": "PotPC_25_HammerBreaking",
+      "source": "The Crust Breaking Hammer is breaking the hard crust. Break it into loose pieces so the big crust boulders can be removed.",
+      "text": "क्रस्ट ब्रेकिंग हैमर कठोर क्रस्ट को तोड़ रहा है। इसे ढीले टुकड़ों में तोड़ें ताकि बड़े क्रस्ट के टुकड़े हटाए जा सकें।"
+    },
+    {
+      "key": "PotPC_26_LToolGap",
+      "source": "Click the L-Shaped Gap Making Tool in the tools panel to create the proper gap between the yoke and the cover material.",
+      "text": "योक और ढकने वाली सामग्री के बीच सही गैप बनाने के लिए टूल पैनल में L-आकार के गैप मेकिंग टूल पर क्लिक करें।"
+    },
+    {
+      "key": "PotPC_27_Boulders",
+      "source": "The camera moves to the ash bucket. Click on the highlighted boulders to lift them and place them into the ash bucket.",
+      "text": "कैमरा ऐश बकेट की ओर जाता है। हाइलाइट किए गए बोल्डरों पर क्लिक करके उन्हें उठाएँ और ऐश बकेट में रखें।"
+    },
+    {
+      "key": "Practice_ControllerGuide",
+      "source": "Practice Mode.\nThe step instructions are hidden. Perform every task yourself.\n\nNeed a hint?\nIf you are stuck for 10 seconds the bulb button (on the right side) glows. After 5 more seconds an arrow points to it. Click the bulb to see the training instruction for the current step.\n\nControls.\nRight Mouse drag: look around. Left Mouse: interact.",
+      "text": "प्रैक्टिस मोड।\nचरणों के निर्देश छिपे हैं। हर कार्य स्वयं करें।\n\nसंकेत चाहिए?\nयदि आप 10 सेकंड तक अटके रहते हैं तो बल्ब बटन (दाईं ओर) चमकने लगता है। 5 सेकंड बाद एक तीर उसकी ओर इशारा करता है। मौजूदा चरण का प्रशिक्षण निर्देश देखने के लिए बल्ब पर क्लिक करें।\n\nनियंत्रण।\nराइट माउस ड्रैग: चारों ओर देखें। लेफ्ट माउस: इंटरैक्ट करें।"
+    },
+    {
+      "key": "Practice_About",
+      "source": "Pot Redressing Practice.\nYou will now perform the complete pot redressing process on your own, from tool selection to final inspection.\n\nUse the bulb button whenever you need a hint, then click Start Practice to begin.",
+      "text": "पॉट रीड्रेसिंग प्रैक्टिस।\nअब आप टूल चयन से लेकर अंतिम निरीक्षण तक पूरी पॉट रीड्रेसिंग प्रक्रिया स्वयं करेंगे।\n\nसंकेत की आवश्यकता होने पर बल्ब बटन का उपयोग करें, फिर शुरू करने के लिए प्रैक्टिस शुरू करें पर क्लिक करें।"
+    },
+    {
+      "key": "PotPC_00_ControlsGuide",
+      "source": "VIRTUAL REALITY & 3D CONTROLS. Follow the control guide below to learn how to navigate and interact with the environment. Controller Guide. Look Around\nHold the Right Mouse Button and drag the mouse to rotate the view.\n\nInteract\nUse the Left Mouse Button to select highlighted objects, points of interest, buttons, or other interactive elements.",
+      "text": "वर्चुअल रियलिटी और 3D नियंत्रण। पर्यावरण में नेविगेट करने और उससे इंटरैक्ट करने का तरीका सीखने के लिए नीचे दी गई नियंत्रण गाइड का पालन करें। इधर-उधर देखने के लिए माउस का दायाँ बटन दबाए रखें और माउस को खींचें। चुनी जाने वाली वस्तुओं, रुचि के बिंदुओं, बटनों या अन्य इंटरैक्टिव तत्वों को चुनने के लिए माउस के बाएँ बटन का उपयोग करें।"
+    },
+    {
+      "key": "PotPC_05_OpenHood6__practice",
+      "source": "Approach the pot. Click on the highlighted hood to open it.",
+      "text": "पॉट के पास जाएँ। हुड पर क्लिक करके उसे खोलें।"
+    },
+    {
+      "key": "PotPC_06_OpenHood7__practice",
+      "source": "Click on the next highlighted hood to open it and get full access to the pot.",
+      "text": "अगले हुड पर क्लिक करके उसे खोलें और पॉट तक पूरी पहुँच पाएँ।"
+    },
+    {
+      "key": "PotPC_11_CloseHood6__practice",
+      "source": "Click on the highlighted hood to close it.",
+      "text": "हुड पर क्लिक करके उसे बंद करें।"
+    },
+    {
+      "key": "PotPC_27_Boulders__practice",
+      "source": "The camera moves to the ash bucket. Click on the highlighted boulders to lift them and place them into the ash bucket.",
+      "text": "कैमरा ऐश बकेट की ओर जाता है। बोल्डरों पर क्लिक करके उन्हें उठाएँ और ऐश बकेट में रखें।"
+    }
+  ]
+}
